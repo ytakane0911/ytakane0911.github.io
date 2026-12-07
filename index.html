@@ -135,6 +135,97 @@ SOFTWARE.
 #contact .contact-links .hp-gh-contact:focus-visible {outline:2px solid currentColor;outline-offset:4px}
 </style>
 <!-- HP_GITHUB_END -->
+<!-- HP_UPDATE_20261207: restrained profile layout; no additional asset files required. -->
+<style id="hp-profile-update-20261207">
+html[data-hp-design="calm"] #profile .hero-grid {
+  align-items: start;
+  gap: 32px;
+  overflow: visible;
+  border: 0;
+  border-radius: 0 !important;
+  background: transparent;
+  box-shadow: none !important;
+}
+html[data-hp-design="calm"] #profile .hero-copy {
+  padding: 0;
+  background: transparent;
+}
+#profile .profile-title-block .role-secondary {
+  display: block;
+  margin-top: 7px;
+  color: #627484;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.65;
+}
+/* The existing CV exporter reads textContent, including this separator. */
+#profile .role-export-separator { display: none; }
+#profile .role-secondary a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #bac6ce;
+  text-underline-offset: 3px;
+}
+html[data-hp-design="calm"] #profile .profile-links-inline {
+  display: block;
+  margin-top: 18px;
+  padding-top: 0;
+  border: 0;
+}
+#profile .profile-notes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin-top: 20px;
+  color: var(--muted, #627484);
+  font-size: 12.5px;
+  line-height: 1.7;
+}
+#profile .profile-notes p { margin: 0; }
+html[data-hp-design="calm"] #profile .hero-visual {
+  min-height: 0;
+  margin: 0;
+  background: transparent;
+}
+#profile .hero-visual::after { content: none; display: none; }
+#profile .hero-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  filter: none;
+}
+html[data-hp-design="calm"] #profile .visual-caption {
+  position: static;
+  padding: 12px 0 0;
+  color: var(--ink, #273f52);
+}
+html[data-hp-design="calm"] #profile .visual-caption strong {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.65;
+  letter-spacing: 0;
+}
+html[data-hp-design="calm"] #profile .visual-caption p {
+  margin: 6px 0 0;
+  color: var(--muted, #627484);
+  font-size: 13px;
+  line-height: 1.7;
+}
+html[data-hp-design="calm"] :is(.news-row .label, .project-meta .pill) {
+  padding: 0;
+  border: 0;
+  border-radius: 0 !important;
+  background: transparent;
+  color: var(--muted, #627484);
+  font-weight: 400 !important;
+}
+@media (max-width: 860px) {
+  html[data-hp-design="calm"] #profile .hero-grid { gap: 26px; }
+}
+</style>
 </head>
   <body>
     <a class="skip-link" href="#main">本文へ移動</a>
@@ -186,7 +277,7 @@ SOFTWARE.
       <main class="main" id="main">
         <!--=========================================================
   PROFILE / プロフィール
-  Edit name, affiliation, summary, keywords, profile links, and highlights.
+  Edit name, affiliation, secondary role, summary, profile links, and notes.
 =========================================================-->
         <section class="hero" id="profile">
           <div class="container">
@@ -206,27 +297,20 @@ SOFTWARE.
                     width="960"
                   >
                   <div class="profile-title-block">
-                    <div class="overline">URBAN CLIMATE SCIENTIST</div>
                     <h1>髙根 雄也<span>YUYA TAKANE</span>
                     </h1>
-                    <p class="role">国立環境研究所 気候変動適応センター 主任研究員（気象予報士）</p>
+                    <p class="role">国立環境研究所 気候変動適応センター 主任研究員（気象予報士）<span class="role-export-separator" aria-hidden="true"> / </span>
+                      <span class="role-secondary"><a href="https://weatherattributioncenter.jp/" rel="noopener noreferrer" target="_blank">極端気象アトリビューションセンター（WAC）</a> リサーチフェロー</span>
+                    </p>
                   </div>
                 </div>
                 <p class="summary">都市気候、建物エネルギー、人工排熱、極端高温、気候変動適応を対象に、観測・数値モデル・社会データを組み合わせた研究を行っています。</p>
-                <div class="hero-focus">
-                  <span>都市気候</span>
-                  <span>建物エネルギー</span>
-                  <span>人工排熱</span>
-                  <span>極端高温</span>
-                  <span>気候変動適応</span>
-                </div>
                 <div class="profile-actions">
                   <a class="btn primary" href="#achievements">研究業績</a>
                   <button class="btn cv-export-trigger" id="openCvExport" type="button">フルCVを出力</button>
                   <a class="btn" href="#contact">連絡先</a>
                 </div>
                 <div aria-label="RESEARCHER PROFILES" class="profile-links-inline">
-                  <span class="profile-links-label">RESEARCHER PROFILES</span>
                   <div class="profile-links-list">
                     <a href="https://www.nies.go.jp/research/researchers/302610.html" rel="noopener noreferrer" target="_blank">NIES研究者紹介</a>
                     <a href="https://scholar.google.com/citations?user=30iZl_oAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Google Scholar</a>
@@ -240,19 +324,10 @@ SOFTWARE.
                     <!-- HP_GITHUB_END -->
                   </div>
                 </div>
-                <div class="hero-highlights">
-                  <div>
-                    <small>CURRENT</small>
-                    <b>JST創発｜研究代表者</b>
-                  </div>
-                  <div>
-                    <small>AWARD</small>
-                    <b>日本気象学会 正野賞 2025</b>
-                  </div>
-                  <div>
-                    <small>OPEN MODEL</small>
-                    <b>SLUCM+BEM</b>
-                  </div>
+                <div class="profile-notes">
+                  <p>JST創発｜研究代表者</p>
+                  <p>日本気象学会 正野賞 2025</p>
+                  <p>SLUCM+BEM</p>
                 </div>
               </div>
               <figure class="hero-visual">
@@ -267,13 +342,7 @@ SOFTWARE.
                   srcset="assets/images/optimized/hero-tokyo-900.webp 900w, assets/images/optimized/hero-tokyo-1600.webp 1600w"
                   width="1600"
                 >
-                <div class="visual-tags">
-                  <span>Observation</span>
-                  <span>Model</span>
-                  <span>Impact</span>
-                </div>
                 <figcaption class="visual-caption">
-                  <small>RESEARCH VISION</small>
                   <strong>都市を、気候・エネルギー・人間活動の統合システムとして捉える</strong>
                   <p>極端高温の理解から、世界の都市の適応・緩和策まで。</p>
                 </figcaption>
@@ -297,6 +366,23 @@ SOFTWARE.
             </div>
             <div class="news-list">
               <!--LATEST ITEMS / 初期表示する最新情報-->
+              <!-- NEWS_UPDATE_20261207_BEGIN: website announcement dates, not publication or appointment dates. -->
+              <div class="news-row">
+                <time datetime="2026-12-07" title="お知らせ掲載日（論文公開日・参画開始日ではありません）">2026.12.07</time>
+                <p>【論文公開】人工排熱が都市気候に与える影響を、熱の発生量・気温の応答・フィードバックの枠組みで整理した総説Li et al. (2026)が、<i>Reviews of Geophysics</i>に掲載されました。<a class="text-link" href="https://doi.org/10.1029/2026RG000944" rel="noopener noreferrer" target="_blank">論文</a></p>
+                <span class="label">論文</span>
+              </div>
+              <div class="news-row">
+                <time datetime="2026-12-07" title="お知らせ掲載日（論文公開日・参画開始日ではありません）">2026.12.07</time>
+                <p>【論文公開】日本全国を5 km格子で解析し、電力消費の気温・湿度に対する感応度の地域差を評価したNakajima et al. (2026)が、<i>Results in Engineering</i>に公開されました。<a class="text-link" href="https://doi.org/10.1016/j.rineng.2026.114518" rel="noopener noreferrer" target="_blank">論文</a></p>
+                <span class="label">論文</span>
+              </div>
+              <div class="news-row">
+                <time datetime="2026-12-07" title="お知らせ掲載日（論文公開日・参画開始日ではありません）">2026.12.07</time>
+                <p><a class="text-link" href="https://weatherattributioncenter.jp/" rel="noopener noreferrer" target="_blank">極端気象アトリビューションセンター（WAC）</a>にリサーチフェローとして参加しています。WACは、日本の極端気象に対する地球温暖化等の影響を、イベント・アトリビューションの手法で分析・発信しています。</p>
+                <span class="label">活動</span>
+              </div>
+              <!-- NEWS_UPDATE_20261207_END -->
               <!-- NEWS_UPDATE_20261020_BEGIN
                    Dates below are website announcement dates, NOT acceptance dates.
                    お知らせ掲載日を記載。正確な受理日は未確認のため記載していません。 -->
@@ -1133,6 +1219,40 @@ SOFTWARE.
   data-type: paper | grant | award | book | review | press | outreach | intl | domestic | service
   Detailed templates: EDITING_GUIDE.md-->
               <!--CATEGORY: PEER-REVIEWED PAPERS / 査読付き論文-->
+              <article
+                class="achievement-source"
+                data-id="paper-2026-anthropogenic-heat-urban-climate-systems-rg000944"
+                data-meta="Reviews of Geophysics, 64(4), e2026RG000944"
+                data-role="共著者"
+                data-summary=""
+                data-themes="都市・エネルギー"
+                data-title="Anthropogenic Heat in Urban Climate Systems: Forcing, Sensitivity, and Feedback"
+                data-type="paper"
+                data-url="https://doi.org/10.1029/2026RG000944"
+                data-year="2026"
+                data-year-label="2026"
+              >
+                <div class="achievement-cv">Li, D., A. C. G. Varquez, T. Sun, <strong class="self-name">Y. Takane</strong>, J. Yang, M. Ding, and D. Sailor, 2026: Anthropogenic Heat in Urban Climate Systems: Forcing, Sensitivity, and Feedback. <i>Reviews of Geophysics</i>, <strong>64</strong>(4), e2026RG000944. doi:<a class="text-link" href="https://doi.org/10.1029/2026RG000944" rel="noopener noreferrer" target="_blank"> 10.1029/2026RG000944 </a>
+                </div>
+                <div class="achievement-reference">Li, D., A. C. G. Varquez, T. Sun, <strong class="self-name">Y. Takane</strong>, J. Yang, M. Ding, and D. Sailor (2026). Anthropogenic Heat in Urban Climate Systems: Forcing, Sensitivity, and Feedback. <em>Reviews of Geophysics</em>, <strong>64</strong>(4), e2026RG000944. <a href="https://doi.org/10.1029/2026RG000944" rel="noopener noreferrer" target="_blank">https://doi.org/10.1029/2026RG000944</a>.</div>
+              </article>
+              <article
+                class="achievement-source"
+                data-id="paper-2026-nationwide-temperature-humidity-electricity-rineng-114518"
+                data-meta="Results in Engineering, 114518"
+                data-role="共著者"
+                data-summary=""
+                data-themes="都市・エネルギー"
+                data-title="Nationwide 5-km analysis of regional variations in temperature and humidity sensitivities of electricity consumption in Japan"
+                data-type="paper"
+                data-url="https://doi.org/10.1016/j.rineng.2026.114518"
+                data-year="2026"
+                data-year-label="2026"
+              >
+                <div class="achievement-cv">Nakajima, K., T. Honda, <strong class="self-name">Y. Takane</strong>, and S. Ishidoya, 2026: Nationwide 5-km analysis of regional variations in temperature and humidity sensitivities of electricity consumption in Japan. <i>Results in Engineering</i>, 114518. doi:<a class="text-link" href="https://doi.org/10.1016/j.rineng.2026.114518" rel="noopener noreferrer" target="_blank"> 10.1016/j.rineng.2026.114518 </a>
+                </div>
+                <div class="achievement-reference">Nakajima, K., T. Honda, <strong class="self-name">Y. Takane</strong>, and S. Ishidoya (2026). Nationwide 5-km analysis of regional variations in temperature and humidity sensitivities of electricity consumption in Japan. <em>Results in Engineering</em>, 114518. <a href="https://doi.org/10.1016/j.rineng.2026.114518" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.rineng.2026.114518</a>.</div>
+              </article>
               <article
                 class="achievement-source"
                 data-id="paper-2026-unlocking-perovskite-solar-cells-jobe-117536"
