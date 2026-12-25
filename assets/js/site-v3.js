@@ -641,30 +641,59 @@ function loadPublicationMetrics(){
     let publicData={records:{}};
     let publicError=null;
     try{
-      const response=await fetch('assets/data/publication_metrics.json',{cache:'default'});
+      const response=await fetch('assets/data/publication_metrics.json',{cache:'no-cache'});
       if(!response.ok)throw new Error(`HTTP ${response.status}`);
       publicData=await response.json();
     }catch(error){publicError=error}
     let cachedData=null;
     try{cachedData=JSON.parse(localStorage.getItem('yuyaPublicationMetricsCacheV2')||'null')}catch(error){}
-    publicationMetrics={...(publicData.records||{}),...(cachedData?.records||{})};
-    publicationMetricsMeta=cachedData?.records?{...publicData,...cachedData,records:publicationMetrics}:publicData;
+    // Merge by DOI and source date, keeping manually supplied JCR/WoS fields separate.
+    const papers=achievements.filter(p=>p.type==='paper');
+    const dataDate=(r,source)=>Date.parse(r?.openalex_retrieved_at||r?.openalex_updated_at||source?.generated_at||'')||0;
+    let usingCache=false,latest=0,latestDate='';
+    publicationMetrics={};
+    for(const paper of papers){
+      const key=paper.doi;
+      if(!key)continue;
+      const pub=publicData.records?.[key],local=cachedData?.records?.[key];
+      if(!pub&&!local)continue;
+      let m={...(pub||{})};
+      const preferLocal=local&&(!pub||dataDate(local,cachedData)>dataDate(pub,publicData))&&
+        (hasMetricNumber(local.openalex_citations)||hasMetricNumber(local.openalex_fwci));
+      if(preferLocal){
+        for(const [field,value] of Object.entries(local)){
+          if(field.startsWith('openalex_')||['issn_l','source_display_name'].includes(field))m[field]=value;
+        }
+        usingCache=true;
+      }
+      if(local&&(!pub||(Date.parse(local.manual_updated_at)||0)>(Date.parse(pub.manual_updated_at)||0))){
+        for(const field of ['jif','jif_year','wos_citations','wos_top_10_percent','manual_updated_at']){
+          if(local[field]!==undefined)m[field]=local[field];
+        }
+        if(m.manual_updated_at||hasMetricNumber(m.jif)||hasMetricNumber(m.wos_citations))usingCache=true;
+      }
+      publicationMetrics[key]=m;
+      const source=preferLocal?cachedData:publicData;
+      const stamp=dataDate(m,source);
+      if(stamp>latest&&metricParts(paper).length){
+        latest=stamp;
+        latestDate=m.openalex_retrieved_at||m.openalex_updated_at||source.generated_at;
+      }
+    }
+    publicationMetricsMeta={generated_at:latestDate,records:publicationMetrics};
     publicationMetricsLoaded=true;
-    const values=Object.values(publicationMetrics);
-    const available=values.filter(m=>hasMetricNumber(m.openalex_citations)||hasMetricNumber(m.wos_citations)||hasMetricNumber(m.openalex_fwci)||hasMetricNumber(m.jif)).length;
+    const available=papers.filter(p=>metricParts(p).length>0).length;
     if(status){
-      const date=publicationMetricsMeta.generated_at?String(publicationMetricsMeta.generated_at).slice(0,10):'';
-      const localNote=cachedData?.records?(LANG==='ja'?'（このブラウザで取得した値を含む）':' (including values fetched in this browser)'):'';
+      const date=latestDate?String(latestDate).slice(0,10):'';
+      const localNote=usingCache?(LANG==='ja'?'（このブラウザでの更新を含む）':' (including local updates)'):'';
       if(available){
         status.textContent=LANG==='ja'
-          ?`論文指標：${available}件にデータあり${date?`（更新 ${date}）`:''}${localNote}。各論文の書誌・DOI直後に表示しています。JIFはJCR値を登録した場合のみ表示します。`
-          :`Publication metrics are available for ${available} papers${date?` (updated ${date})`:''}${localNote} and are displayed immediately after each citation / DOI. JIF appears only when an authorized JCR value has been entered.`;
+          ?`論文${papers.length}件のうち${available}件に指標を表示しています。${date?'最終取得日 '+date:''}${localNote}`
+          :`Metrics are available for ${available} of ${papers.length} papers.${date?' Last retrieved '+date:''}${localNote}`;
       }else{
-        status.textContent=LANG==='ja'
-          ?'論文指標はまだ取得されていません。下の「論文指標の取得・更新」からOpenAlexデータを取得すると、各論文の書誌・DOI直後に表示されます。'
-          :'Publication metrics have not yet been fetched. Use the owner tool below to retrieve OpenAlex data; the values will then appear immediately after each citation / DOI.';
+        status.textContent=LANG==='ja'?'論文指標を読み込めませんでした。':'Publication metrics are currently unavailable.';
       }
-      if(publicError&&!cachedData?.records)status.dataset.loadError=String(publicError);
+      if(publicError&&!usingCache)status.dataset.loadError=String(publicError);
     }
     // Metrics are visible only in the formal/CV view. Avoid a second full render on the landing view.
     if(state.view==='cv')renderAll();

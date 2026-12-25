@@ -80,7 +80,7 @@
     </script>
     <!-- HP04_NOTO_20260922 scripts -->
 <script defer src="assets/js/hp04-ui.js?v=hp04-noto-20260922"></script>
-<script defer src="assets/js/site-v3.js?v=hp04-noto-20260922"></script>
+<script defer src="assets/js/site-v3.js?v=metrics-20261226"></script>
   
 <!-- HP04_NOTO_20260922 styles / Japanese web font -->
 <meta name="hp-design-release" content="HP04_NOTO_20260922">
@@ -136,7 +136,7 @@ SOFTWARE.
 </style>
 <!-- HP_GITHUB_END -->
 <!-- HP_UPDATE_20261213: selected design option 1; no new production assets required. -->
-<meta name="hp-content-updated" content="2026-12-13">
+<meta name="hp-content-updated" content="2026-12-26">
 <style id="hp-design1-20261213">
 /* HP_DESIGN1_20261213
    Full-page implementation of the selected December 7 proposal, option 1.
@@ -246,7 +246,7 @@ SOFTWARE.
     background: #fff;
   }
   html[data-hp-design="calm"] .topbar-left { display: flex; align-items: center; min-width: 0; }
-  html[data-hp-design="calm"] .topbar-brand { min-width: 0; }
+  html[data-hp-design="calm"] .topbar-brand { min-width: max-content; white-space: nowrap; }
   html[data-hp-design="calm"] .topbar-brand strong { font-size: 17px; letter-spacing: 0; }
   html[data-hp-design="calm"] .topbar-brand span { font-size: 10px; letter-spacing: .06em; color: #536474; }
   html[data-hp-design="calm"] .language-switch {
@@ -681,40 +681,38 @@ SOFTWARE.
             </div>
             <div class="news-list">
               <!--LATEST ITEMS / 初期表示する最新情報-->
-              <!-- NEWS_UPDATE_20261213: announcement date; conditional acceptance status from the author's report. -->
+              <!-- GMD publication, 21 December 2026 -->
               <div class="news-row">
-                <time datetime="2026-12-13" title="Website announcement date, not the editorial decision date">13 December 2026</time>
-                <p>Our paper introducing a prognostic indoor temperature scheme in SLUCM+BEM v2.0 (Takane et al.) has been accepted in <i>Geoscientific Model Development</i>. The model supports assessments of indoor and outdoor thermal environments and building electricity consumption, including conditions without air conditioning. <a class="text-link" href="https://doi.org/10.5194/egusphere-2026-1307" rel="noopener noreferrer" target="_blank">Preprint</a></p>
-                <span class="label">Paper</span>
+                <time datetime="2026-12-21" title="Publication date">21 December 2026</time>
+                <p><i>Geoscientific Model Development</i> has published our paper on SLUCM+BEM v2.0 (Takane et al., 2026). The model now predicts how indoor temperatures change with outdoor temperature, ventilation and the use of heating and cooling. <a class="text-link" href="https://gmd.copernicus.org/articles/19/12061/2026/gmd-19-12061-2026.html" rel="noopener noreferrer" target="_blank">Read the paper</a></p>
+                <span class="label">Publication</span>
               </div>
               <!-- NEWS_UPDATE_20261207_BEGIN: website announcement dates, not publication or appointment dates. -->
               <div class="news-row">
-                <time datetime="2026-12-07" title="Website announcement date, not the publication or appointment date">7 December 2026</time>
-                <p>Our review of anthropogenic heat in urban climate systems, synthesizing heat emissions, temperature responses and feedbacks, has been published in <i>Reviews of Geophysics</i> (Li et al., 2026). <a class="text-link" href="https://doi.org/10.1029/2026RG000944" rel="noopener noreferrer" target="_blank">Paper</a></p>
+                <time datetime="2026-12-07" title="Website announcement date">7 December 2026</time>
+                <p>Our review in <i>Reviews of Geophysics</i> examines how anthropogenic heat affects urban temperatures and how changes in temperature feed back on heat emissions (Li et al., 2026). <a class="text-link" href="https://doi.org/10.1029/2026RG000944" rel="noopener noreferrer" target="_blank">Paper</a></p>
                 <span class="label">Publication</span>
               </div>
               <div class="news-row">
-                <time datetime="2026-12-07" title="Website announcement date, not the publication or appointment date">7 December 2026</time>
-                <p>The paper by Nakajima et al., a nationwide 5-km analysis of regional differences in the temperature and humidity sensitivities of electricity consumption in Japan, has been published in <i>Results in Engineering</i>. <a class="text-link" href="https://doi.org/10.1016/j.rineng.2026.114518" rel="noopener noreferrer" target="_blank">Paper</a></p>
+                <time datetime="2026-12-07" title="Website announcement date">7 December 2026</time>
+                <p>Our study of how electricity use responds to temperature and humidity across Japan is available online in <i>Results in Engineering</i>. Nakajima et al. mapped regional differences on a 5 km grid. <a class="text-link" href="https://doi.org/10.1016/j.rineng.2026.114518" rel="noopener noreferrer" target="_blank">Paper</a></p>
                 <span class="label">Publication</span>
               </div>
               <div class="news-row">
-                <time datetime="2026-12-07" title="Website announcement date, not the publication or appointment date">7 December 2026</time>
+                <time datetime="2026-12-07" title="Website announcement date">7 December 2026</time>
                 <p>I am participating as a Research Fellow at <a class="text-link" href="https://weatherattributioncenter.jp/en/" rel="noopener noreferrer" target="_blank">Weather Attribution Center Japan (WAC Japan)</a>, which uses event attribution to assess and communicate the influence of human-induced warming and other climate variability on extreme weather in Japan.</p>
                 <span class="label">Activity</span>
               </div>
               <!-- NEWS_UPDATE_20261207_END -->
-              <!-- NEWS_UPDATE_20261020_BEGIN
-                   Dates below are website announcement dates, NOT acceptance dates.
-                   Exact acceptance dates were not verified and are not supplied. -->
+              <!-- NEWS_UPDATE_20261020_BEGIN: original announcement dates retained. -->
               <div class="news-row">
-                <time datetime="2026-10-20" title="Website announcement date, not the acceptance date">20 October 2026</time>
-                <p>Our paper by Ohashi et al. (2026) on mitigation scenarios for heatstroke mortality due to indoor overheating using urban climate–epidemiological models has been accepted for publication in <i>Sustainable Cities and Society</i> and is now available online. <a class="text-link" href="https://doi.org/10.1016/j.scs.2026.107984" rel="noopener noreferrer" target="_blank">Paper</a></p>
+                <time datetime="2026-10-20" title="Website announcement date">20 October 2026</time>
+                <p>Ohashi et al. (2026) used urban climate and epidemiological models to assess measures to reduce heatstroke deaths caused by indoor overheating. The paper is available in <i>Sustainable Cities and Society</i>. <a class="text-link" href="https://doi.org/10.1016/j.scs.2026.107984" rel="noopener noreferrer" target="_blank">Paper</a></p>
                 <span class="label">Publication</span>
               </div>
               <div class="news-row">
-                <time datetime="2026-10-20" title="Website announcement date, not the acceptance date">20 October 2026</time>
-                <p>Our paper by Kawashima-Hirano et al. (2026) on the potential of perovskite solar cells in Tokyo’s urban built environments, evaluated using high-resolution numerical simulations, has been accepted for publication in <i>Journal of Building Engineering</i>. <a class="text-link" href="https://doi.org/10.1016/j.jobe.2026.117536" rel="noopener noreferrer" target="_blank">Paper</a></p>
+                <time datetime="2026-10-20" title="Website announcement date">20 October 2026</time>
+                <p>Kawashima-Hirano et al. (2026) used high-resolution simulations to estimate how much electricity perovskite solar cells could generate on buildings in Tokyo. The paper is available in the <i>Journal of Building Engineering</i>. <a class="text-link" href="https://doi.org/10.1016/j.jobe.2026.117536" rel="noopener noreferrer" target="_blank">Paper</a></p>
                 <span class="label">Publication</span>
               </div>
               <!-- NEWS_UPDATE_20261020_END -->
@@ -1148,11 +1146,11 @@ SOFTWARE.
                   2024:
                   SLUCM+BEM (v1.0): a simple parameterisation for dynamic anthropogenic heat and electricity consumption in WRF-Urban (v4.3.2).
                   <i>Geoscientific Model Development</i>,
-                  <strong>17</strong>,
-                  8639-8664.
+                  <strong>17</strong>(23),
+                  8639–8664.
                   doi:<a class="text-link" href="https://doi.org/10.5194/gmd-17-8639-2024" rel="noopener noreferrer" target="_blank"> 10.5194/gmd-17-8639-2024 </a>
                 </div>
-                <p class="featured-update"><strong>v2.0 update:</strong> A prognostic indoor temperature scheme extends the model to conditions without air conditioning. Accepted subject to technical corrections in GMD. <a class="text-link" href="https://doi.org/10.5194/egusphere-2026-1307" rel="noopener noreferrer" target="_blank">Preprint</a></p>
+                <p class="featured-update">Version 2.0 predicts indoor temperatures even when heating and cooling are off. It reduced the overestimation of electricity use in Tokyo’s office districts. <a class="text-link" href="https://doi.org/10.5194/gmd-19-12061-2026" rel="noopener noreferrer" target="_blank">Version 2.0 paper (2026)</a></p>
               </article>
               <article class="featured">
                 <div class="featured-media">
@@ -1200,8 +1198,8 @@ SOFTWARE.
                   <strong class="self-name">Takane, Y.</strong>, K. Nakajima, and Y. Kikegawa,
                   2022:
                   Urban climate changes during the COVID-19 pandemic: Integration of urban-building-energy model with social big data.
-                  <i>NPJ Climate and Atmospheric Science</i>,
-                  <strong>5</strong>,
+                  <i>npj Climate and Atmospheric Science</i>,
+                  <strong>5</strong>(1),
                   44.
                   doi:<a class="text-link" href="https://doi.org/10.1038/s41612-022-00268-0" rel="noopener noreferrer" target="_blank"> 10.1038/s41612-022-00268-0 </a>
                 </div>
@@ -1226,8 +1224,8 @@ SOFTWARE.
                   <strong class="self-name">Takane, Y.</strong>, Y. Kikegawa, M. Hara, and C. S. B. Grimmond,
                 2019:
                 Urban warming and future air-conditioning use in an Asian megacity: Importance of positive feedback.
-                <i>NPJ Climate and Atmospheric Science</i>,
-                <strong>2</strong>,
+                <i>npj Climate and Atmospheric Science</i>,
+                <strong>2</strong>(1),
                 39.
                 doi:<a class="text-link" href="https://doi.org/10.1038/s41612-019-0096-2" rel="noopener noreferrer" target="_blank"> 10.1038/s41612-019-0096-2 </a>
                 </div>
@@ -1253,7 +1251,7 @@ SOFTWARE.
                 2015:
                 Investigation of a recent extreme high-temperature event in the Tokyo metropolitan area using numerical simulations: the potential role of a 'hybrid' foehn wind.
                 <i>Quarterly Journal of the Royal Meteorological Society</i>,
-                <strong>141</strong>,
+                <strong>141</strong>(690),
                 1857–1869.
                 doi:<a class="text-link" href="https://doi.org/10.1002/qj.2490" rel="noopener noreferrer" target="_blank"> 10.1002/qj.2490 </a>
                 </div>
@@ -1380,22 +1378,21 @@ SOFTWARE.
                 </div>
                 <div class="achievement-reference">Nakajima, K., T. Honda, <strong class="self-name">Y. Takane</strong>, and S. Ishidoya (2027). Nationwide 5-km analysis of regional variations in temperature and humidity sensitivities of electricity consumption in Japan. <em>Results in Engineering</em>, <strong>33</strong>, 114518. <a href="https://doi.org/10.1016/j.rineng.2026.114518" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.rineng.2026.114518</a>.</div>
               </article>
-              <!-- Accepted subject to technical corrections in GMD; the DOI below identifies the EGUsphere preprint. -->
               <article
                 class="achievement-source"
                 data-id="paper-2026-slucm-bem-v2-0-prognostic-indoor-temperature"
-                data-meta="Geoscientific Model Development, in press"
+                data-meta="Geoscientific Model Development, 19(24), 12061–12087"
                 data-role="First author"
-                data-summary="A prognostic indoor temperature scheme enables assessments of indoor and outdoor thermal environments and building electricity consumption, including conditions without air conditioning."
+                data-summary="SLUCM+BEM v2.0 predicts indoor temperature from outdoor conditions, ventilation and the use of heating and cooling. It can simulate unconditioned homes and reduces the overestimation of electricity consumption in Tokyo’s office districts."
                 data-themes="Models &amp; open science|Urban climate &amp; energy|Heat &amp; health"
                 data-title="SLUCM+BEM (v2.0): implementing a prognostic indoor temperature scheme for application to global cities"
                 data-type="paper"
-                data-url="https://doi.org/10.5194/egusphere-2026-1307"
+                data-url="https://doi.org/10.5194/gmd-19-12061-2026"
                 data-year="2026"
                 data-year-label="2026"
               >
-                <div class="achievement-cv"><strong class="self-name">Takane, Y.</strong>, Y. Kikegawa, Z. Luo, H. Kusaka, and S. Grimmond, 2026: SLUCM+BEM (v2.0): implementing a prognostic indoor temperature scheme for application to global cities. <i>Geoscientific Model Development</i>, accepted subject to technical corrections. Preprint: <a class="text-link" href="https://doi.org/10.5194/egusphere-2026-1307" rel="noopener noreferrer" target="_blank">10.5194/egusphere-2026-1307</a>.</div>
-                <div class="achievement-reference"><strong class="self-name">Takane, Y.</strong>, Y. Kikegawa, Z. Luo, H. Kusaka, and S. Grimmond (2026). SLUCM+BEM (v2.0): implementing a prognostic indoor temperature scheme for application to global cities. <em>Geoscientific Model Development</em>, accepted subject to technical corrections. Preprint: <a href="https://doi.org/10.5194/egusphere-2026-1307" rel="noopener noreferrer" target="_blank">https://doi.org/10.5194/egusphere-2026-1307</a>.</div>
+                <div class="achievement-cv"><strong class="self-name">Takane, Y.</strong>, Y. Kikegawa, Z. Luo, H. Kusaka, and S. Grimmond, 2026: SLUCM+BEM (v2.0): implementing a prognostic indoor temperature scheme for application to global cities. <i>Geoscientific Model Development</i>, <strong>19</strong>(24), 12061–12087. doi: <a class="text-link" href="https://doi.org/10.5194/gmd-19-12061-2026" rel="noopener noreferrer" target="_blank">10.5194/gmd-19-12061-2026</a></div>
+                <div class="achievement-reference"><strong class="self-name">Takane, Y.</strong>, Y. Kikegawa, Z. Luo, H. Kusaka, and S. Grimmond (2026). SLUCM+BEM (v2.0): implementing a prognostic indoor temperature scheme for application to global cities. <em>Geoscientific Model Development</em>, <strong>19</strong>(24), 12061–12087. <a class="text-link" href="https://doi.org/10.5194/gmd-19-12061-2026" rel="noopener noreferrer" target="_blank">https://doi.org/10.5194/gmd-19-12061-2026</a></div>
               </article>
               <article
                 class="achievement-source"
@@ -1410,9 +1407,9 @@ SOFTWARE.
                 data-year="2026"
                 data-year-label="2026"
               >
-                <div class="achievement-cv">Li, D., A. C. G. Varquez, T. Sun, <strong class="self-name">Y. Takane</strong>, J. Yang, M. Ding, and D. Sailor, 2026: Anthropogenic Heat in Urban Climate Systems: Forcing, Sensitivity, and Feedback. <i>Reviews of Geophysics</i>, <strong>64</strong>(4), e2026RG000944. doi:<a class="text-link" href="https://doi.org/10.1029/2026RG000944" rel="noopener noreferrer" target="_blank"> 10.1029/2026RG000944 </a>
+                <div class="achievement-cv">Li, D., A. C. Galang Varquez, T. Sun, <strong class="self-name">Y. Takane</strong>, J. Yang, M. Ding, and D. Sailor, 2026: Anthropogenic Heat in Urban Climate Systems: Forcing, Sensitivity, and Feedback. <i>Reviews of Geophysics</i>, <strong>64</strong>(4), e2026RG000944. doi:<a class="text-link" href="https://doi.org/10.1029/2026RG000944" rel="noopener noreferrer" target="_blank"> 10.1029/2026RG000944 </a>
                 </div>
-                <div class="achievement-reference">Li, D., A. C. G. Varquez, T. Sun, <strong class="self-name">Y. Takane</strong>, J. Yang, M. Ding, and D. Sailor (2026). Anthropogenic Heat in Urban Climate Systems: Forcing, Sensitivity, and Feedback. <em>Reviews of Geophysics</em>, <strong>64</strong>(4), e2026RG000944. <a href="https://doi.org/10.1029/2026RG000944" rel="noopener noreferrer" target="_blank">https://doi.org/10.1029/2026RG000944</a>.</div>
+                <div class="achievement-reference">Li, D., A. C. Galang Varquez, T. Sun, <strong class="self-name">Y. Takane</strong>, J. Yang, M. Ding, and D. Sailor (2026). Anthropogenic Heat in Urban Climate Systems: Forcing, Sensitivity, and Feedback. <em>Reviews of Geophysics</em>, <strong>64</strong>(4), e2026RG000944. <a href="https://doi.org/10.1029/2026RG000944" rel="noopener noreferrer" target="_blank">https://doi.org/10.1029/2026RG000944</a>.</div>
               </article>
               <article
                 class="achievement-source"
@@ -1429,7 +1426,7 @@ SOFTWARE.
               >
                 <div class="achievement-cv">Kawashima-Hirano, T., A. Ozawa, K. Yamaguchi, <strong class="self-name">Y. Takane</strong>, and T. Ihara, 2026: Unlocking the superior potential of perovskite solar cells in urban built environments: A high-resolution numerical study in Tokyo. <i>Journal of Building Engineering</i>, <strong>133</strong>, 117536. doi:<a class="text-link" href="https://doi.org/10.1016/j.jobe.2026.117536" rel="noopener noreferrer" target="_blank"> 10.1016/j.jobe.2026.117536 </a>
                 </div>
-                <div class="achievement-reference">Kawashima-Hirano, T., A. Ozawa, K. Yamaguchi, <strong class="self-name">Y. Takane</strong>, and T. Ihara, 2026: Unlocking the superior potential of perovskite solar cells in urban built environments: A high-resolution numerical study in Tokyo. <em>Journal of Building Engineering</em>, <strong>133</strong>, 117536. <a href="https://doi.org/10.1016/j.jobe.2026.117536" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.jobe.2026.117536</a>.</div>
+                <div class="achievement-reference">Kawashima-Hirano, T., A. Ozawa, K. Yamaguchi, <strong class="self-name">Y. Takane</strong>, and T. Ihara (2026). Unlocking the superior potential of perovskite solar cells in urban built environments: A high-resolution numerical study in Tokyo. <em>Journal of Building Engineering</em>, <strong>133</strong>, 117536. <a href="https://doi.org/10.1016/j.jobe.2026.117536" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.jobe.2026.117536</a>.</div>
               </article>
               <article
                 class="achievement-source"
@@ -1474,7 +1471,7 @@ SOFTWARE.
               <article
                 class="achievement-source"
                 data-id="paper-2026-air-conditioning-use-and-ambulance-transports-2"
-                data-meta="Environment &amp; Health, 4, 2119–2125"
+                data-meta="Environment &amp; Health, 4(9), 2119–2125"
                 data-role="Co-author"
                 data-summary=""
                 data-themes="Urban climate &amp; energy|Heat &amp; health"
@@ -1489,16 +1486,16 @@ SOFTWARE.
                         2026:
                         Air conditioning use and ambulance transports for heat-related illness across summer months in the Tokyo Metropolitan Area.
                         <i>Environment &amp; Health</i>,
-                        <strong>4</strong>,
+                        <strong>4</strong>(9),
                         2119–2125.
                         doi:<a class="text-link" href="https://doi.org/10.1021/envhealth.5c00808" rel="noopener noreferrer" target="_blank"> 10.1021/envhealth.5c00808 </a>
                 </div>
-                <div class="achievement-reference">Yamasaki, L., C. F. S. Ng, A. Tobias, Y. Takane , K. Yamaguchi, and M. Hashizume (2026). Air conditioning use and ambulance transports for heat-related illness across summer months in the Tokyo Metropolitan Area. <em>Environment &amp; Health</em>, 4, 2119–2125. <a href="https://doi.org/10.1021/envhealth.5c00808" rel="noopener noreferrer" target="_blank">https://doi.org/10.1021/envhealth.5c00808</a>.</div>
+                <div class="achievement-reference">Yamasaki, L., C. F. S. Ng, A. Tobias, Y. Takane, K. Yamaguchi, and M. Hashizume (2026). Air conditioning use and ambulance transports for heat-related illness across summer months in the Tokyo Metropolitan Area. <em>Environment &amp; Health</em>, 4(9), 2119–2125. <a href="https://doi.org/10.1021/envhealth.5c00808" rel="noopener noreferrer" target="_blank">https://doi.org/10.1021/envhealth.5c00808</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2026-heat-related-mortality-mapping-to-inform-heat-3"
-                data-meta="Landscape and Ecological Engineering, 22, 211–223"
+                data-meta="Landscape and Ecological Engineering, 22(2), 211–223"
                 data-role="Co-author"
                 data-summary=""
                 data-themes="Heat &amp; health|Adaptation &amp; mitigation"
@@ -1513,16 +1510,16 @@ SOFTWARE.
                         2026:
                         Heat-related mortality mapping to inform heat adaptation measures.
                         <i>Landscape and Ecological Engineering</i>,
-                        <strong>22</strong>,
+                        <strong>22</strong>(2),
                         211–223.
                         doi:<a class="text-link" href="https://doi.org/10.1007/s11355-026-00701-z" rel="noopener noreferrer" target="_blank"> 10.1007/s11355-026-00701-z </a>
                 </div>
-                <div class="achievement-reference">Park, C.Y., V.L.H. Phung, K. Nakajima, Y. Takane , and H. Kondo (2026). Heat-related mortality mapping to inform heat adaptation measures. <em>Landscape and Ecological Engineering</em>, 22 , 211–223. <a href="https://doi.org/10.1007/s11355-026-00701-z" rel="noopener noreferrer" target="_blank">https://doi.org/10.1007/s11355-026-00701-z</a>.</div>
+                <div class="achievement-reference">Park, C.Y., V.L.H. Phung, K. Nakajima, Y. Takane, and H. Kondo (2026). Heat-related mortality mapping to inform heat adaptation measures. <em>Landscape and Ecological Engineering</em>, 22(2), 211–223. <a href="https://doi.org/10.1007/s11355-026-00701-z" rel="noopener noreferrer" target="_blank">https://doi.org/10.1007/s11355-026-00701-z</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2026-modeling-outdoor-heatstroke-morbidity-to-impr-4"
-                data-meta="SOLA, 22, 5"
+                data-meta="SOLA, 22(1), 5"
                 data-role="Co-author"
                 data-summary=""
                 data-themes="Models &amp; open science|Heat &amp; health|Adaptation &amp; mitigation"
@@ -1537,11 +1534,11 @@ SOFTWARE.
                         2026:
                         Modeling outdoor heatstroke morbidity to improve urban climate adaptation strategies.
                         <i>SOLA</i>,
-                        <strong>22</strong>,
+                        <strong>22</strong>(1),
                         5.
                         doi:<a class="text-link" href="https://doi.org/10.1007/s44393-025-00005-9" rel="noopener noreferrer" target="_blank"> 10.1007/s44393-025-00005-9 </a>
                 </div>
-                <div class="achievement-reference">Nemoto, M., K. Yamaguchi, Y. Takane , T. Suzuki, Y. Kokubu, and T. Ihara (2026). Modeling outdoor heatstroke morbidity to improve urban climate adaptation strategies. <em>SOLA</em>, 22 , 5. <a href="https://doi.org/10.1007/s44393-025-00005-9" rel="noopener noreferrer" target="_blank">https://doi.org/10.1007/s44393-025-00005-9</a>.</div>
+                <div class="achievement-reference">Nemoto, M., K. Yamaguchi, Y. Takane, T. Suzuki, Y. Kokubu, and T. Ihara (2026). Modeling outdoor heatstroke morbidity to improve urban climate adaptation strategies. <em>SOLA</em>, 22(1), 5. <a href="https://doi.org/10.1007/s44393-025-00005-9" rel="noopener noreferrer" target="_blank">https://doi.org/10.1007/s44393-025-00005-9</a>.</div>
               </article>
               <article
                 class="achievement-source"
@@ -1565,7 +1562,7 @@ SOFTWARE.
                         113941.
                         doi:<a class="text-link" href="https://doi.org/10.1016/j.buildenv.2025.113941" rel="noopener noreferrer" target="_blank"> 10.1016/j.buildenv.2025.113941 </a>
                 </div>
-                <div class="achievement-reference">Sun, Y., Y. Takane , K. Yamaguchi, and T. Ihara (2026). The photovoltaic heat island effect in Tokyo: Morphological dependence and spatiotemporal dynamics of PV-induced urban warming. <em>Building and Environment</em>, 288 , 113941. <a href="https://doi.org/10.1016/j.buildenv.2025.113941" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.buildenv.2025.113941</a>.</div>
+                <div class="achievement-reference">Sun, Y., Y. Takane, K. Yamaguchi, and T. Ihara (2026). The photovoltaic heat island effect in Tokyo: Morphological dependence and spatiotemporal dynamics of PV-induced urban warming. <em>Building and Environment</em>, 288, 113941. <a href="https://doi.org/10.1016/j.buildenv.2025.113941" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.buildenv.2025.113941</a>.</div>
               </article>
               <article
                 class="achievement-source"
@@ -1589,12 +1586,12 @@ SOFTWARE.
                         102374.
                         doi:<a class="text-link" href="https://doi.org/10.1016/j.uclim.2025.102374" rel="noopener noreferrer" target="_blank"> 10.1016/j.uclim.2025.102374 </a>
                 </div>
-                <div class="achievement-reference">Yamaguchi, K., Y. Takane , and T. Ihara (2025). Urban cooling and CO 2 reduction potentials of mass deployment of heat pump water heaters in Tokyo. <em>Urban Climate</em>, 61 , 102374. <a href="https://doi.org/10.1016/j.uclim.2025.102374" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.uclim.2025.102374</a>.</div>
+                <div class="achievement-reference">Yamaguchi, K., Y. Takane, and T. Ihara (2025). Urban cooling and CO 2 reduction potentials of mass deployment of heat pump water heaters in Tokyo. <em>Urban Climate</em>, 61, 102374. <a href="https://doi.org/10.1016/j.uclim.2025.102374" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.uclim.2025.102374</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2025-modeling-the-effect-of-trees-on-energy-demand-7"
-                data-meta="Journal of Advances in Modeling Earth Systems, 17, e2024MS004590"
+                data-meta="Journal of Advances in Modeling Earth Systems, 17(3), e2024MS004590"
                 data-role="Co-author"
                 data-summary=""
                 data-themes="Models &amp; open science|Urban climate &amp; energy"
@@ -1605,14 +1602,14 @@ SOFTWARE.
                 data-year-label="2025"
               >
                 <div class="achievement-cv">
-                        Meili, N., X. Zheng, <strong class="self-name">Y. Takane</strong>, K. Nakajima, K. Yamaguchi, D. Chi, Y. Zhu, J. Wang, Y. Qiu, A. Paschalis, G. Manoli, P. Burlando, T. Puay Yok, and S. Fatichi, 2025: Modeling the effect of trees on energy demand for indoor cooling and dehumidification across cities and climates. <i>Journal of Advances in Modeling Earth Systems</i>, <strong>17</strong>, e2024MS004590. doi:<a class="text-link" href="https://doi.org/10.1029/2024MS004590" rel="noopener noreferrer" target="_blank">  10.1029/2024MS004590 </a>
+                        Meili, N., X. Zheng, <strong class="self-name">Y. Takane</strong>, K. Nakajima, K. Yamaguchi, D. Chi, Y. Zhu, J. Wang, Y. Qiu, A. Paschalis, G. Manoli, P. Burlando, P. Y. Tan, and S. Fatichi, 2025: Modeling the effect of trees on energy demand for indoor cooling and dehumidification across cities and climates. <i>Journal of Advances in Modeling Earth Systems</i>, <strong>17</strong>(3), e2024MS004590. doi:<a class="text-link" href="https://doi.org/10.1029/2024MS004590" rel="noopener noreferrer" target="_blank">  10.1029/2024MS004590 </a>
                 </div>
-                <div class="achievement-reference">Meili, N., X. Zheng, Y. Takane , K. Nakajima, K. Yamaguchi, D. Chi, Y. Zhu, J. Wang, Y. Qiu, A. Paschalis, G. Manoli, P. Burlando, T. Puay Yok, and S. Fatichi (2025). Modeling the effect of trees on energy demand for indoor cooling and dehumidification across cities and climates. <em>Journal of Advances in Modeling Earth Systems</em>, 17 , e2024MS004590. <a href="https://doi.org/10.1029/2024MS004590" rel="noopener noreferrer" target="_blank">https://doi.org/10.1029/2024MS004590</a>.</div>
+                <div class="achievement-reference">Meili, N., X. Zheng, Y. Takane, K. Nakajima, K. Yamaguchi, D. Chi, Y. Zhu, J. Wang, Y. Qiu, A. Paschalis, G. Manoli, P. Burlando, P. Y. Tan, and S. Fatichi (2025). Modeling the effect of trees on energy demand for indoor cooling and dehumidification across cities and climates. <em>Journal of Advances in Modeling Earth Systems</em>, 17(3), e2024MS004590. <a href="https://doi.org/10.1029/2024MS004590" rel="noopener noreferrer" target="_blank">https://doi.org/10.1029/2024MS004590</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2025-predicting-the-reduction-in-heatstroke-and-he-8"
-                data-meta="Environmental Research: Health, 3, 025001"
+                data-meta="Environmental Research: Health, 3(2), 025001"
                 data-role="Co-author"
                 data-summary=""
                 data-themes="Heat &amp; health"
@@ -1627,16 +1624,16 @@ SOFTWARE.
                         2025:
                         Predicting the reduction in heatstroke and heart disease-related mortality under urban modification scenarios using machine learning.
                         <i>Environmental Research: Health</i>,
-                        <strong>3</strong>,
+                        <strong>3</strong>(2),
                         025001.
                         doi:<a class="text-link" href="https://doi.org/10.1088/2752-5309/ada96e" rel="noopener noreferrer" target="_blank"> 10.1088/2752-5309/ada96e </a>
                 </div>
-                <div class="achievement-reference">Ohashi, Y., K. Nakajima, Y. Takane , Y. Kikegawa, T. Ihara, and K. Oka (2025). Predicting the reduction in heatstroke and heart disease-related mortality under urban modification scenarios using machine learning. <em>Environmental Research: Health</em>, 3 , 025001. <a href="https://doi.org/10.1088/2752-5309/ada96e" rel="noopener noreferrer" target="_blank">https://doi.org/10.1088/2752-5309/ada96e</a>.</div>
+                <div class="achievement-reference">Ohashi, Y., K. Nakajima, Y. Takane, Y. Kikegawa, T. Ihara, and K. Oka (2025). Predicting the reduction in heatstroke and heart disease-related mortality under urban modification scenarios using machine learning. <em>Environmental Research: Health</em>, 3(2), 025001. <a href="https://doi.org/10.1088/2752-5309/ada96e" rel="noopener noreferrer" target="_blank">https://doi.org/10.1088/2752-5309/ada96e</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2024-slucm-bem-v1-0-a-simple-parameterisation-for-9"
-                data-meta="Geoscientific Model Development, 17, 8639-8664"
+                data-meta="Geoscientific Model Development, 17(23), 8639–8664"
                 data-role="First author"
                 data-summary=""
                 data-themes="Models &amp; open science|Urban climate &amp; energy"
@@ -1651,11 +1648,11 @@ SOFTWARE.
                         2024:
                         SLUCM+BEM (v1.0): a simple parameterisation for dynamic anthropogenic heat and electricity consumption in WRF-Urban (v4.3.2).
                         <i>Geoscientific Model Development</i>,
-                        <strong>17</strong>,
-                        8639-8664.
+                        <strong>17</strong>(23),
+                        8639–8664.
                         doi:<a class="text-link" href="https://doi.org/10.5194/gmd-17-8639-2024" rel="noopener noreferrer" target="_blank"> 10.5194/gmd-17-8639-2024 </a>
                 </div>
-                <div class="achievement-reference">Takane, Y. , Y. Kikegawa, K. Nakajima, and H. Kusaka (2024). SLUCM+BEM (v1.0): a simple parameterisation for dynamic anthropogenic heat and electricity consumption in WRF-Urban (v4.3.2). <em>Geoscientific Model Development</em>, 17 , 8639-8664. <a href="https://doi.org/10.5194/gmd-17-8639-2024" rel="noopener noreferrer" target="_blank">https://doi.org/10.5194/gmd-17-8639-2024</a>.</div>
+                <div class="achievement-reference">Takane, Y., Y. Kikegawa, K. Nakajima, and H. Kusaka (2024). SLUCM+BEM (v1.0): a simple parameterisation for dynamic anthropogenic heat and electricity consumption in WRF-Urban (v4.3.2). <em>Geoscientific Model Development</em>, 17(23), 8639–8664. <a href="https://doi.org/10.5194/gmd-17-8639-2024" rel="noopener noreferrer" target="_blank">https://doi.org/10.5194/gmd-17-8639-2024</a>.</div>
               </article>
               <article
                 class="achievement-source"
@@ -1671,7 +1668,7 @@ SOFTWARE.
                 data-year-label="2024"
               >
                 <div class="achievement-cv">
-                        Langendijk, G. S., T. Halenka, P. Hoffmann, M. Adinolfi, A. A. Campino, O. Asselin, S. Bastin, B. Bechtel, M. Belda, A. Bushenkova, A. Campanale, K. P. Chun, K. Constantinidou, E. Coppola, M. Demuzere, Q.-V. Doan, J. Evans, H. Feldmann, J. Fernandez, L. Fita, P. Hadjinicolaou, R. Hamdi, M. Hundhausen, D. Grawe, F. Johannsen, J. Milovac, E. Katragkou, N. El I. Kerroumi, S. Kotlarski, B. Le Roy, A. Lemonsu, C. Lennard, M. Lipson, S. Mandal, L. E. M. Pabón, V. Pavlidis, J.-P. Pietikäinen, M. Raffa, E. Raluy-López, D. Rechid, R. Ito, J.-P. Schulz, P. M.M. Soares, <strong class="self-name">Y. Takane</strong>, C. Teichmann, M. Thatcher, S. Top, B. V. Schaeybroeck, F. Wang, and J. Yuan,
+                        Langendijk, G. S., T. Halenka, P. Hoffmann, M. Adinolfi, A. Aldama Campino, O. Asselin, S. Bastin, B. Bechtel, M. Belda, A. Bushenkova, A. Campanale, K. P. Chun, K. Constantinidou, E. Coppola, M. Demuzere, Q.-V. Doan, J. Evans, H. Feldmann, J. Fernandez, L. Fita, P. Hadjinicolaou, R. Hamdi, M. Hundhausen, D. Grawe, F. Johannsen, J. Milovac, E. Katragkou, N. El I. Kerroumi, S. Kotlarski, B. Le Roy, A. Lemonsu, C. Lennard, M. Lipson, S. Mandal, L. E. Muñoz Pabón, V. Pavlidis, J.-P. Pietikäinen, M. Raffa, E. Raluy-López, D. Rechid, R. Ito, J.-P. Schulz, P. M. M. Soares, <strong class="self-name">Y. Takane</strong>, C. Teichmann, M. Thatcher, S. Top, B. Van Schaeybroeck, F. Wang, and J. Yuan,
                         2024:
                         Towards better understanding the urban environment and its interactions with regional climate change - The WCRP CORDEX Flagship Pilot Study URB-RCC.
                         <i>Urban Climate</i>,
@@ -1679,12 +1676,12 @@ SOFTWARE.
                         102165.
                         doi:<a class="text-link" href="https://doi.org/10.1016/j.uclim.2024.102165" rel="noopener noreferrer" target="_blank"> 10.1016/j.uclim.2024.102165 </a>
                 </div>
-                <div class="achievement-reference">Langendijk, G. S., T. Halenka, P. Hoffmann, M. Adinolfi, A. A. Campino, O. Asselin, S. Bastin, B. Bechtel, M. Belda, A. Bushenkova, A. Campanale, K. P. Chun, K. Constantinidou, E. Coppola, M. Demuzere, Q.-V. Doan, J. Evans, H. Feldmann, J. Fernandez, L. Fita, P. Hadjinicolaou, R. Hamdi, M. Hundhausen, D. Grawe, F. Johannsen, J. Milovac, E. Katragkou, N. El I. Kerroumi, S. Kotlarski, B. Le Roy, A. Lemonsu, C. Lennard, M. Lipson, S. Mandal, L. E. M. Pabón, V. Pavlidis, J.-P. Pietikäinen, M. Raffa, E. Raluy-López, D. Rechid, R. Ito, J.-P. Schulz, P. M.M. Soares, Y. Takane , C. Teichmann, M. Thatcher, S. Top, B. V. Schaeybroeck, F. Wang, and J. Yuan (2024). Towards better understanding the urban environment and its interactions with regional climate change - The WCRP CORDEX Flagship Pilot Study URB-RCC. <em>Urban Climate</em>, 58 , 102165. <a href="https://doi.org/10.1016/j.uclim.2024.102165" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.uclim.2024.102165</a>.</div>
+                <div class="achievement-reference">Langendijk, G. S., T. Halenka, P. Hoffmann, M. Adinolfi, A. Aldama Campino, O. Asselin, S. Bastin, B. Bechtel, M. Belda, A. Bushenkova, A. Campanale, K. P. Chun, K. Constantinidou, E. Coppola, M. Demuzere, Q.-V. Doan, J. Evans, H. Feldmann, J. Fernandez, L. Fita, P. Hadjinicolaou, R. Hamdi, M. Hundhausen, D. Grawe, F. Johannsen, J. Milovac, E. Katragkou, N. El I. Kerroumi, S. Kotlarski, B. Le Roy, A. Lemonsu, C. Lennard, M. Lipson, S. Mandal, L. E. Muñoz Pabón, V. Pavlidis, J.-P. Pietikäinen, M. Raffa, E. Raluy-López, D. Rechid, R. Ito, J.-P. Schulz, P. M. M. Soares, Y. Takane, C. Teichmann, M. Thatcher, S. Top, B. Van Schaeybroeck, F. Wang, and J. Yuan (2024). Towards better understanding the urban environment and its interactions with regional climate change - The WCRP CORDEX Flagship Pilot Study URB-RCC. <em>Urban Climate</em>, 58, 102165. <a href="https://doi.org/10.1016/j.uclim.2024.102165" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.uclim.2024.102165</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2024-impacts-of-local-topography-on-snowfall-distr-11"
-                data-meta="SOLA, 20, 323-330"
+                data-meta="SOLA, 20, 323–330"
                 data-role="Co-author"
                 data-summary=""
                 data-themes="Other"
@@ -1700,10 +1697,10 @@ SOFTWARE.
                         Impacts of local topography on snowfall distribution in the Kanto Plain: A case study.
                         <i>SOLA</i>,
                         <strong>20</strong>,
-                        323-330.
+                        323–330.
                         doi:<a class="text-link" href="https://doi.org/10.2151/sola.2024-043" rel="noopener noreferrer" target="_blank"> 10.2151/sola.2024-043 </a>
                 </div>
-                <div class="achievement-reference">Kawase, H., T. Ito, Y. Sakamoto, and Y. Takane (2024). Impacts of local topography on snowfall distribution in the Kanto Plain: A case study. <em>SOLA</em>, 20 , 323-330. <a href="https://doi.org/10.2151/sola.2024-043" rel="noopener noreferrer" target="_blank">https://doi.org/10.2151/sola.2024-043</a>.</div>
+                <div class="achievement-reference">Kawase, H., T. Ito, Y. Sakamoto, and Y. Takane (2024). Impacts of local topography on snowfall distribution in the Kanto Plain: A case study. <em>SOLA</em>, 20, 323–330. <a href="https://doi.org/10.2151/sola.2024-043" rel="noopener noreferrer" target="_blank">https://doi.org/10.2151/sola.2024-043</a>.</div>
               </article>
               <article
                 class="achievement-source"
@@ -1727,12 +1724,12 @@ SOFTWARE.
                         101859.
                         doi:<a class="text-link" href="https://doi.org/10.1016/j.uclim.2024.101859" rel="noopener noreferrer" target="_blank"> 10.1016/j.uclim.2024.101859 </a>
                 </div>
-                <div class="achievement-reference">Yamaguchi, K., Y. Takane , and T. Ihara (2024). Climate change adaptation and mitigation potential of EVs in Tokyo Metropolitan Area. <em>Urban Climate</em>, 55 , 101859. <a href="https://doi.org/10.1016/j.uclim.2024.101859" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.uclim.2024.101859</a>.</div>
+                <div class="achievement-reference">Yamaguchi, K., Y. Takane, and T. Ihara (2024). Climate change adaptation and mitigation potential of EVs in Tokyo Metropolitan Area. <em>Urban Climate</em>, 55, 101859. <a href="https://doi.org/10.1016/j.uclim.2024.101859" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.uclim.2024.101859</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2024-heat-related-mortality-and-ambulance-transpor-13"
-                data-meta="Environmental Epidemiology, 8, e292"
+                data-meta="Environmental Epidemiology, 8(2), e292"
                 data-role="Co-author"
                 data-summary=""
                 data-themes="Heat &amp; health"
@@ -1743,15 +1740,39 @@ SOFTWARE.
                 data-year-label="2024"
               >
                 <div class="achievement-cv">
-                        Yamasaki, L., Kamada, T., C. F. S. Ng, <strong class="self-name">Y. Takane</strong>, K. Nakajima, K. Yamaguchi, K. Oka, Y. Kim, and M. Hashizume,
+                        Yamasaki, L., T. Kamada, C. F. S. Ng, <strong class="self-name">Y. Takane</strong>, K. Nakajima, K. Yamaguchi, K. Oka, Y. Honda, Y. Kim, and M. Hashizume,
                         2024:
                         Heat-related mortality and ambulance transport after a power outage in the Tokyo metropolitan area.
                         <i>Environmental Epidemiology</i>,
-                        <strong>8</strong>,
+                        <strong>8</strong>(2),
                         e292.
                         doi:<a class="text-link" href="https://doi.org/10.1097/EE9.0000000000000292" rel="noopener noreferrer" target="_blank"> 10.1097/EE9.0000000000000292 </a>
                 </div>
-                <div class="achievement-reference">Yamasaki, L., Kamada, T., C. F. S. Ng, Y. Takane , K. Nakajima, K. Yamaguchi, K. Oka, Y. Kim, and M. Hashizume (2024). Heat-related mortality and ambulance transport after a power outage in the Tokyo metropolitan area. <em>Environmental Epidemiology</em>, 8 , e292. <a href="https://doi.org/10.1097/EE9.0000000000000292" rel="noopener noreferrer" target="_blank">https://doi.org/10.1097/EE9.0000000000000292</a>.</div>
+                <div class="achievement-reference">Yamasaki, L., T. Kamada, C. F. S. Ng, Y. Takane, K. Nakajima, K. Yamaguchi, K. Oka, Y. Honda, Y. Kim, and M. Hashizume (2024). Heat-related mortality and ambulance transport after a power outage in the Tokyo metropolitan area. <em>Environmental Epidemiology</em>, 8(2), e292. <a href="https://doi.org/10.1097/EE9.0000000000000292" rel="noopener noreferrer" target="_blank">https://doi.org/10.1097/EE9.0000000000000292</a>.</div>
+              </article>
+              <article
+                class="achievement-source"
+                data-id="paper-2023-evaluation-of-30-urban-land-surface-models-in-15"
+                data-meta="Quarterly Journal of the Royal Meteorological Society, 150(758), 126–169"
+                data-role="Co-author"
+                data-summary=""
+                data-themes="Models &amp; open science"
+                data-title="Evaluation of 30 urban land surface models in the Urban-PLUMBER project: Phase 1 results"
+                data-type="paper"
+                data-url="https://doi.org/10.1002/qj.4589"
+                data-year="2024"
+                data-year-label="2024"
+              >
+                <div class="achievement-cv">
+                        Lipson, M. J., S. Grimmond, M. Best, G. Abramowitz, A. Coutts, N. Tapper, J.-J. Baik, M. Beyers, L. Blunn, S. Boussetta, E. Bou-Zeid, M. G. De Kauwe, C. de Munck, M. Demuzere, S. Fatichi, K. Fortuniak, B.-S. Han, M. A. Hendry, Y. Kikegawa, H. Kondo, D.-I. Lee, S.-H. Lee, A. Lemonsu, T. Machado, G. Manoli, A. Martilli, V. Masson, J. McNorton, N. Meili, D. Meyer, K. A. Nice, K. W. Oleson, S.-B. Park, M. Roth, R. Schoetter, A. Simón-Moral, G.-J. Steeneveld, T. Sun, <strong class="self-name">Y. Takane</strong>, M. Thatcher, A. Tsiringakis, M. Varentsov, C. Wang, Z.-H. Wang, and A. J. Pitman,
+                        2024:
+                        Evaluation of 30 urban land surface models in the Urban-PLUMBER project: Phase 1 results.
+                        <i>Quarterly Journal of the Royal Meteorological Society</i>,
+                        <strong>150</strong>(758),
+                        126–169.
+                        doi:<a class="text-link" href="https://doi.org/10.1002/qj.4589" rel="noopener noreferrer" target="_blank"> 10.1002/qj.4589 </a>
+                </div>
+                <div class="achievement-reference">Lipson, M. J., S. Grimmond, M. Best, G. Abramowitz, A. Coutts, N. Tapper, J.-J. Baik, M. Beyers, L. Blunn, S. Boussetta, E. Bou-Zeid, M. G. De Kauwe, C. de Munck, M. Demuzere, S. Fatichi, K. Fortuniak, B.-S. Han, M. A. Hendry, Y. Kikegawa, H. Kondo, D.-I. Lee, S.-H. Lee, A. Lemonsu, T. Machado, G. Manoli, A. Martilli, V. Masson, J. McNorton, N. Meili, D. Meyer, K. A. Nice, K. W. Oleson, S.-B. Park, M. Roth, R. Schoetter, A. Simón-Moral, G.-J. Steeneveld, T. Sun, Y. Takane, M. Thatcher, A. Tsiringakis, M. Varentsov, C. Wang, Z.-H. Wang, and A. J. Pitman (2024). Evaluation of 30 urban land surface models in the Urban-PLUMBER project: Phase 1 results. <em>Quarterly Journal of the Royal Meteorological Society</em>, 150(758), 126–169. <a href="https://doi.org/10.1002/qj.4589" rel="noopener noreferrer" target="_blank">https://doi.org/10.1002/qj.4589</a>.</div>
               </article>
               <article
                 class="achievement-source"
@@ -1775,40 +1796,16 @@ SOFTWARE.
                         108310.
                         doi:<a class="text-link" href="https://doi.org/10.1016/j.envint.2023.108310" rel="noopener noreferrer" target="_blank"> 10.1016/j.envint.2023.108310 </a>
                 </div>
-                <div class="achievement-reference">Chua, P. L. C., Y. Takane , C. F. S. Ng, K. Oka, Y. Honda, Y. Kim, and M. Hashizume (2023). Net impact of air conditioning on heat-related mortality in Japanese cities. <em>Environment International</em>, 181 , 108310. <a href="https://doi.org/10.1016/j.envint.2023.108310" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.envint.2023.108310</a>.</div>
-              </article>
-              <article
-                class="achievement-source"
-                data-id="paper-2023-evaluation-of-30-urban-land-surface-models-in-15"
-                data-meta="Quarterly Journal of the Royal Meteorological Society, 150, 126–169"
-                data-role="Co-author"
-                data-summary=""
-                data-themes="Models &amp; open science"
-                data-title="Evaluation of 30 urban land surface models in the Urban-PLUMBER project: Phase 1 results"
-                data-type="paper"
-                data-url="https://doi.org/10.1002/qj.4589"
-                data-year="2023"
-                data-year-label="2023"
-              >
-                <div class="achievement-cv">
-                        Lipson, M., C. S. B. Grimmond, M. Best, G. Abramowitz, A. Coutts, N. Tapper, J.-J. Baik, M. Beyers, L. Blunn, S. Boussetta, E. Bou-Zeid, M. G. De Kauwe, C. de Munck, M. Demuzere, S. Fatichi, K. Fortuniak, B.-S. Han, M. Hendry, Y. Kikegawa, H. Kondo, D.-Il Lee, S.-H. Lee, A. Lemonsu, T. Machado, G. Manoli, A. Martilli, V. Masson, J. McNorton, N. Meili, D. Meyer, K. A. Nice, K. W. Oleson, S.-B. Park, M. Roth, R. Schoetter, A. Simón-Moral, G.-J. Steeneveld, T. Sun, <strong class="self-name">Y. Takane</strong>, M. Thatcher, A. Tsiringakis, M. Varentsov, C. Wang, Z.-H. Wang, and A. Pitman,
-                        2023:
-                        Evaluation of 30 urban land surface models in the Urban-PLUMBER project: Phase 1 results.
-                        <i>Quarterly Journal of the Royal Meteorological Society</i>,
-                        <strong>150</strong>,
-                        126–169.
-                        doi:<a class="text-link" href="https://doi.org/10.1002/qj.4589" rel="noopener noreferrer" target="_blank"> 10.1002/qj.4589 </a>
-                </div>
-                <div class="achievement-reference">Lipson, M., C. S. B. Grimmond, M. Best, G. Abramowitz, A. Coutts, N. Tapper, J.-J. Baik, M. Beyers, L. Blunn, S. Boussetta, E. Bou-Zeid, M. G. De Kauwe, C. de Munck, M. Demuzere, S. Fatichi, K. Fortuniak, B.-S. Han, M. Hendry, Y. Kikegawa, H. Kondo, D.-Il Lee, S.-H. Lee, A. Lemonsu, T. Machado, G. Manoli, A. Martilli, V. Masson, J. McNorton, N. Meili, D. Meyer, K. A. Nice, K. W. Oleson, S.-B. Park, M. Roth, R. Schoetter, A. Simón-Moral, G.-J. Steeneveld, T. Sun, Y. Takane , M. Thatcher, A. Tsiringakis, M. Varentsov, C. Wang, Z.-H. Wang, and A. Pitman (2023). Evaluation of 30 urban land surface models in the Urban-PLUMBER project: Phase 1 results. <em>Quarterly Journal of the Royal Meteorological Society</em>, 150 , 126–169. <a href="https://doi.org/10.1002/qj.4589" rel="noopener noreferrer" target="_blank">https://doi.org/10.1002/qj.4589</a>.</div>
+                <div class="achievement-reference">Chua, P. L. C., Y. Takane, C. F. S. Ng, K. Oka, Y. Honda, Y. Kim, and M. Hashizume (2023). Net impact of air conditioning on heat-related mortality in Japanese cities. <em>Environment International</em>, 181, 108310. <a href="https://doi.org/10.1016/j.envint.2023.108310" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.envint.2023.108310</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2023-machine-learning-analysis-and-future-risk-pre-16"
-                data-meta="Scientific Reports, 13, 17020"
+                data-meta="Scientific Reports, 13(1), 17020"
                 data-role="Co-author"
                 data-summary=""
                 data-themes="Heat &amp; health"
-                data-title="Machine learning analysis and future risk prediction of weather-sensitive cardiovascular disease mortality during summer in Tokyo, Japan"
+                data-title="Machine learning analysis and risk prediction of weather-sensitive mortality related to cardiovascular disease during summer in Tokyo, Japan"
                 data-type="paper"
                 data-url="https://doi.org/10.1038/s41598-023-44181-9"
                 data-year="2023"
@@ -1817,13 +1814,13 @@ SOFTWARE.
                 <div class="achievement-cv">
                         Ohashi, Y., T. Ihara, K. Oka, <strong class="self-name">Y. Takane</strong>, and Y. Kikegawa,
                         2023:
-                        Machine learning analysis and future risk prediction of weather-sensitive cardiovascular disease mortality during summer in Tokyo, Japan.
+                        Machine learning analysis and risk prediction of weather-sensitive mortality related to cardiovascular disease during summer in Tokyo, Japan.
                         <i>Scientific Reports</i>,
-                        <strong>13</strong>,
+                        <strong>13</strong>(1),
                         17020.
                         doi:<a class="text-link" href="https://doi.org/10.1038/s41598-023-44181-9" rel="noopener noreferrer" target="_blank"> 10.1038/s41598-023-44181-9 </a>
                 </div>
-                <div class="achievement-reference">Ohashi, Y., T. Ihara, K. Oka, Y. Takane , and Y. Kikegawa (2023). Machine learning analysis and future risk prediction of weather-sensitive cardiovascular disease mortality during summer in Tokyo, Japan. <em>Scientific Reports</em>, 13 , 17020. <a href="https://doi.org/10.1038/s41598-023-44181-9" rel="noopener noreferrer" target="_blank">https://doi.org/10.1038/s41598-023-44181-9</a>.</div>
+                <div class="achievement-reference">Ohashi, Y., T. Ihara, K. Oka, Y. Takane, and Y. Kikegawa (2023). Machine learning analysis and risk prediction of weather-sensitive mortality related to cardiovascular disease during summer in Tokyo, Japan. <em>Scientific Reports</em>, 13(1), 17020. <a href="https://doi.org/10.1038/s41598-023-44181-9" rel="noopener noreferrer" target="_blank">https://doi.org/10.1038/s41598-023-44181-9</a>.</div>
               </article>
               <article
                 class="achievement-source"
@@ -1847,7 +1844,7 @@ SOFTWARE.
                         104966.
                         doi:<a class="text-link" href="https://doi.org/10.1016/j.scs.2023.104966" rel="noopener noreferrer" target="_blank"> 10.1016/j.scs.2023.104966 </a>
                 </div>
-                <div class="achievement-reference">Takane, Y. , K. Nakajima, K. Yamaguchi, and Y. Kikegawa (2023). Decarbonisation technologies can halve the nonlinear increase in electricity demand in densely populated areas due to climate change. <em>Sustainable Cities and Society</em>, 99 , 104966. <a href="https://doi.org/10.1016/j.scs.2023.104966" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.scs.2023.104966</a>.</div>
+                <div class="achievement-reference">Takane, Y., K. Nakajima, K. Yamaguchi, and Y. Kikegawa (2023). Decarbonisation technologies can halve the nonlinear increase in electricity demand in densely populated areas due to climate change. <em>Sustainable Cities and Society</em>, 99, 104966. <a href="https://doi.org/10.1016/j.scs.2023.104966" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.scs.2023.104966</a>.</div>
               </article>
               <article
                 class="achievement-source"
@@ -1863,7 +1860,7 @@ SOFTWARE.
                 data-year-label="2023"
               >
                 <div class="achievement-cv">
-                        Zhao, Y., S. Sen, T. Susca, J. Iaria, A. Kubilay, K. Gunawardena, X. Zhou, <strong class="self-name">Y. Takane</strong>, Y. Park, X. Wang, A. Rubin, Y. Fan, C. Yuan, R. Bardhan, D. Derome, D. Ürge-Vorsatz, and J. Garmeliet,
+                        Zhao, Y., S. Sen, T. Susca, J. Iaria, A. Kubilay, K. Gunawardena, X. Zhou, <strong class="self-name">Y. Takane</strong>, Y. Park, X. Wang, A. Rubin, Y. Fan, C. Yuan, R. Bardhan, D. Derome, D. Ürge-Vorsatz, and J. Carmeliet,
                         2023:
                         Beating urban heat: Multimeasure-centric solution sets and a complementary framework for decision-making.
                         <i>Renewable and Sustainable Energy Reviews</i>,
@@ -1871,7 +1868,7 @@ SOFTWARE.
                         113668.
                         doi:<a class="text-link" href="https://doi.org/10.1016/j.rser.2023.113668" rel="noopener noreferrer" target="_blank"> 10.1016/j.rser.2023.113668 </a>
                 </div>
-                <div class="achievement-reference">Zhao, Y., S. Sen, T. Susca, J. Iaria, A. Kubilay, K. Gunawardena, X. Zhou, Y. Takane , Y. Park, X. Wang, A. Rubin, Y. Fan, C. Yuan, R. Bardhan, D. Derome, D. Ürge-Vorsatz, and J. Garmeliet (2023). Beating urban heat: Multimeasure-centric solution sets and a complementary framework for decision-making. <em>Renewable and Sustainable Energy Reviews</em>, 186 , 113668. <a href="https://doi.org/10.1016/j.rser.2023.113668" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.rser.2023.113668</a>.</div>
+                <div class="achievement-reference">Zhao, Y., S. Sen, T. Susca, J. Iaria, A. Kubilay, K. Gunawardena, X. Zhou, Y. Takane, Y. Park, X. Wang, A. Rubin, Y. Fan, C. Yuan, R. Bardhan, D. Derome, D. Ürge-Vorsatz, and J. Carmeliet (2023). Beating urban heat: Multimeasure-centric solution sets and a complementary framework for decision-making. <em>Renewable and Sustainable Energy Reviews</em>, 186, 113668. <a href="https://doi.org/10.1016/j.rser.2023.113668" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.rser.2023.113668</a>.</div>
               </article>
               <article
                 class="achievement-source"
@@ -1895,12 +1892,12 @@ SOFTWARE.
                         113336.
                         doi:<a class="text-link" href="https://doi.org/10.1016/j.enbuild.2023.113336" rel="noopener noreferrer" target="_blank"> 10.1016/j.enbuild.2023.113336 </a>
                 </div>
-                <div class="achievement-reference">Nakajima, K., Y. Takane , Y. Kikegawa, and K. Yamaguchi (2023). Improvement of WRF–CM–BEM and its application to high-resolution hindcasting of summertime urban electricity consumption. <em>Energy and Buildings</em>, 296 , 113336. <a href="https://doi.org/10.1016/j.enbuild.2023.113336" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.enbuild.2023.113336</a>.</div>
+                <div class="achievement-reference">Nakajima, K., Y. Takane, Y. Kikegawa, and K. Yamaguchi (2023). Improvement of WRF–CM–BEM and its application to high-resolution hindcasting of summertime urban electricity consumption. <em>Energy and Buildings</em>, 296, 113336. <a href="https://doi.org/10.1016/j.enbuild.2023.113336" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.enbuild.2023.113336</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2022-impact-of-the-covid-19-pandemic-on-changes-in-20"
-                data-meta="PLoS ONE, 17, e0275935"
+                data-meta="PLoS ONE, 17(10), e0275935"
                 data-role="Co-author"
                 data-summary=""
                 data-themes="Human activity &amp; social data|Heat &amp; health"
@@ -1915,16 +1912,16 @@ SOFTWARE.
                         2022:
                         Impact of the COVID-19 pandemic on changes in temperature-sensitive cardiovascular and respiratory disease mortality in Japan.
                         <i>PLoS ONE</i>,
-                        <strong>17</strong>,
+                        <strong>17</strong>(10),
                         e0275935.
                         doi:<a class="text-link" href="https://doi.org/10.1371/journal.pone.0275935" rel="noopener noreferrer" target="_blank"> 10.1371/journal.pone.0275935 </a>
                 </div>
-                <div class="achievement-reference">Ohashi, Y., Y. Takane , and K. Nakajima (2022). Impact of the COVID-19 pandemic on changes in temperature-sensitive cardiovascular and respiratory disease mortality in Japan. <em>PLoS ONE</em>, 17 , e0275935. <a href="https://doi.org/10.1371/journal.pone.0275935" rel="noopener noreferrer" target="_blank">https://doi.org/10.1371/journal.pone.0275935</a>.</div>
+                <div class="achievement-reference">Ohashi, Y., Y. Takane, and K. Nakajima (2022). Impact of the COVID-19 pandemic on changes in temperature-sensitive cardiovascular and respiratory disease mortality in Japan. <em>PLoS ONE</em>, 17(10), e0275935. <a href="https://doi.org/10.1371/journal.pone.0275935" rel="noopener noreferrer" target="_blank">https://doi.org/10.1371/journal.pone.0275935</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2022-urban-climate-changes-during-the-covid-19-pan-21"
-                data-meta="NPJ Climate and Atmospheric Science, 5, 44"
+                data-meta="npj Climate and Atmospheric Science, 5(1), 44"
                 data-role="First author"
                 data-summary=""
                 data-themes="Models &amp; open science|Urban climate &amp; energy|Human activity &amp; social data"
@@ -1938,12 +1935,12 @@ SOFTWARE.
                   <strong class="self-name">Takane, Y.</strong>, K. Nakajima, and Y. Kikegawa,
                         2022:
                         Urban climate changes during the COVID-19 pandemic: Integration of urban-building-energy model with social big data.
-                        <i>NPJ Climate and Atmospheric Science</i>,
-                        <strong>5</strong>,
+                        <i>npj Climate and Atmospheric Science</i>,
+                        <strong>5</strong>(1),
                         44.
                         doi:<a class="text-link" href="https://doi.org/10.1038/s41612-022-00268-0" rel="noopener noreferrer" target="_blank"> 10.1038/s41612-022-00268-0 </a>
                 </div>
-                <div class="achievement-reference">Takane, Y. , K. Nakajima, and Y. Kikegawa (2022). Urban climate changes during the COVID-19 pandemic: Integration of urban-building-energy model with social big data. <em>NPJ Climate and Atmospheric Science</em>, 5 , 44. <a href="https://doi.org/10.1038/s41612-022-00268-0" rel="noopener noreferrer" target="_blank">https://doi.org/10.1038/s41612-022-00268-0</a>.</div>
+                <div class="achievement-reference">Takane, Y., K. Nakajima, and Y. Kikegawa (2022). Urban climate changes during the COVID-19 pandemic: Integration of urban-building-energy model with social big data. <em>npj Climate and Atmospheric Science</em>, 5(1), 44. <a href="https://doi.org/10.1038/s41612-022-00268-0" rel="noopener noreferrer" target="_blank">https://doi.org/10.1038/s41612-022-00268-0</a>.</div>
               </article>
               <article
                 class="achievement-source"
@@ -1967,7 +1964,7 @@ SOFTWARE.
                         118227.
                         doi:<a class="text-link" href="https://doi.org/10.1016/j.apenergy.2021.118227" rel="noopener noreferrer" target="_blank"> 10.1016/j.apenergy.2021.118227 </a>
                 </div>
-                <div class="achievement-reference">Kikegawa, Y., K. Nakajima, Y. Takane , Y. Ohashi, and T. Ihara (2022). A quantification of classic but unquantified positive feedback effects in the urban-building-energy-climate system. <em>Applied Energy</em>, 307 , 118227. <a href="https://doi.org/10.1016/j.apenergy.2021.118227" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.apenergy.2021.118227</a>.</div>
+                <div class="achievement-reference">Kikegawa, Y., K. Nakajima, Y. Takane, Y. Ohashi, and T. Ihara (2022). A quantification of classic but unquantified positive feedback effects in the urban-building-energy-climate system. <em>Applied Energy</em>, 307, 118227. <a href="https://doi.org/10.1016/j.apenergy.2021.118227" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.apenergy.2021.118227</a>.</div>
               </article>
               <article
                 class="achievement-source"
@@ -1976,27 +1973,27 @@ SOFTWARE.
                 data-role="Co-author"
                 data-summary=""
                 data-themes="Urban climate &amp; energy"
-                data-title="Urban electricity-temperature relationships in the Tokyo Metropolitan Area"
+                data-title="Urban electricity–temperature relationships in the Tokyo Metropolitan Area"
                 data-type="paper"
                 data-url="https://doi.org/10.1016/j.enbuild.2021.111729"
                 data-year="2022"
                 data-year-label="2022"
               >
                 <div class="achievement-cv">
-                        Nakajima, K., <strong class="self-name">Y. Takane</strong>, S. Fukuda, K. Yamaguchi, and Y. Kikegawa,
+                        Nakajima, K., <strong class="self-name">Y. Takane</strong>, S. Fukuba, K. Yamaguchi, and Y. Kikegawa,
                         2022:
-                        Urban electricity-temperature relationships in the Tokyo Metropolitan Area.
+                        Urban electricity–temperature relationships in the Tokyo Metropolitan Area.
                         <i>Energy and Buildings</i>,
                         <strong>256</strong>,
                         111729.
                         doi:<a class="text-link" href="https://doi.org/10.1016/j.enbuild.2021.111729" rel="noopener noreferrer" target="_blank"> 10.1016/j.enbuild.2021.111729 </a>
                 </div>
-                <div class="achievement-reference">Nakajima, K., Y. Takane , S. Fukuda, K. Yamaguchi, and Y. Kikegawa (2022). Urban electricity-temperature relationships in the Tokyo Metropolitan Area. <em>Energy and Buildings</em>, 256 , 111729. <a href="https://doi.org/10.1016/j.enbuild.2021.111729" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.enbuild.2021.111729</a>.</div>
+                <div class="achievement-reference">Nakajima, K., Y. Takane, S. Fukuba, K. Yamaguchi, and Y. Kikegawa (2022). Urban electricity–temperature relationships in the Tokyo Metropolitan Area. <em>Energy and Buildings</em>, 256, 111729. <a href="https://doi.org/10.1016/j.enbuild.2021.111729" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.enbuild.2021.111729</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2021-anthropogenic-co-2-emissions-changes-in-an-ur-24"
-                data-meta="Geophysical Research Letters, 48, e2021GL092600"
+                data-meta="Geophysical Research Letters, 48(15), e2021GL092600"
                 data-role="Co-author"
                 data-summary=""
                 data-themes="Human activity &amp; social data"
@@ -2011,11 +2008,11 @@ SOFTWARE.
                         2021:
                         Anthropogenic CO<sub>2</sub> emissions changes in an urban area of Tokyo, Japan due to the COVID-19 pandemic: A case study during the state of emergency in April-May 2020.
                         <i>Geophysical Research Letters</i>,
-                        <strong>48</strong>,
+                        <strong>48</strong>(15),
                         e2021GL092600.
                         doi:<a class="text-link" href="https://doi.org/10.1029/2021GL092600" rel="noopener noreferrer" target="_blank"> 10.1029/2021GL092600 </a>
                 </div>
-                <div class="achievement-reference">Sugawara, H., S. Ishidoya, Y. Terao, Y. Takane , Y. Kikegawa, and K. Nakajima (2021). Anthropogenic CO 2 emissions changes in an urban area of Tokyo, Japan due to the COVID-19 pandemic: A case study during the state of emergency in April-May 2020. <em>Geophysical Research Letters</em>, 48 , e2021GL092600. <a href="https://doi.org/10.1029/2021GL092600" rel="noopener noreferrer" target="_blank">https://doi.org/10.1029/2021GL092600</a>.</div>
+                <div class="achievement-reference">Sugawara, H., S. Ishidoya, Y. Terao, Y. Takane, Y. Kikegawa, and K. Nakajima (2021). Anthropogenic CO 2 emissions changes in an urban area of Tokyo, Japan due to the COVID-19 pandemic: A case study during the state of emergency in April-May 2020. <em>Geophysical Research Letters</em>, 48(15), e2021GL092600. <a href="https://doi.org/10.1029/2021GL092600" rel="noopener noreferrer" target="_blank">https://doi.org/10.1029/2021GL092600</a>.</div>
               </article>
               <article
                 class="achievement-source"
@@ -2039,12 +2036,12 @@ SOFTWARE.
                         100728.
                         doi:<a class="text-link" href="https://doi.org/10.1016/j.uclim.2020.100728" rel="noopener noreferrer" target="_blank"> 10.1016/j.uclim.2020.100728 </a>
                 </div>
-                <div class="achievement-reference">Nakajima, K., Y. Takane *, Y. Kikegawa, Y. Furuta, and H. Takamatsu (2021). Human behaviour change and its impact on urban climate: Restrictions with the G20 Osaka Summit and COVID-19 outbreak. <em>Urban Climate</em>, 35 , 100728. <a href="https://doi.org/10.1016/j.uclim.2020.100728" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.uclim.2020.100728</a>.</div>
+                <div class="achievement-reference">Nakajima, K., Y. Takane *, Y. Kikegawa, Y. Furuta, and H. Takamatsu (2021). Human behaviour change and its impact on urban climate: Restrictions with the G20 Osaka Summit and COVID-19 outbreak. <em>Urban Climate</em>, 35, 100728. <a href="https://doi.org/10.1016/j.uclim.2020.100728" rel="noopener noreferrer" target="_blank">https://doi.org/10.1016/j.uclim.2020.100728</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2020-asian-megacity-heat-stress-under-future-clima-26"
-                data-meta="Environmental Research Communications, 2, 015004"
+                data-meta="Environmental Research Communications, 2(1), 015004"
                 data-role="First author"
                 data-summary=""
                 data-themes="Urban climate &amp; energy"
@@ -2059,16 +2056,16 @@ SOFTWARE.
                         2020:
                         Asian megacity heat stress under future climate scenarios: Impact of air-conditioning feedback.
                         <i>Environmental Research Communications</i>,
-                        <strong>2</strong>,
+                        <strong>2</strong>(1),
                         015004.
                         doi:<a class="text-link" href="https://doi.org/10.1088/2515-7620/ab6933" rel="noopener noreferrer" target="_blank"> 10.1088/2515-7620/ab6933 </a>
                 </div>
-                <div class="achievement-reference">Takane, Y. , Y. Ohashi, C. S. B. Grimmond, M. Hara, and Y. Kikegawa (2020). Asian megacity heat stress under future climate scenarios: Impact of air-conditioning feedback. <em>Environmental Research Communications</em>, 2 , 015004. <a href="https://doi.org/10.1088/2515-7620/ab6933" rel="noopener noreferrer" target="_blank">https://doi.org/10.1088/2515-7620/ab6933</a>.</div>
+                <div class="achievement-reference">Takane, Y., Y. Ohashi, C. S. B. Grimmond, M. Hara, and Y. Kikegawa (2020). Asian megacity heat stress under future climate scenarios: Impact of air-conditioning feedback. <em>Environmental Research Communications</em>, 2(1), 015004. <a href="https://doi.org/10.1088/2515-7620/ab6933" rel="noopener noreferrer" target="_blank">https://doi.org/10.1088/2515-7620/ab6933</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2019-urban-warming-and-future-air-conditioning-use-27"
-                data-meta="NPJ Climate and Atmospheric Science, 2, 39"
+                data-meta="npj Climate and Atmospheric Science, 2(1), 39"
                 data-role="First author"
                 data-summary=""
                 data-themes="Urban climate &amp; energy"
@@ -2082,17 +2079,17 @@ SOFTWARE.
                   <strong class="self-name">Takane, Y.</strong>, Y. Kikegawa, M. Hara, and C. S. B. Grimmond,
                         2019:
                         Urban warming and future air-conditioning use in an Asian megacity: Importance of positive feedback.
-                        <i>NPJ Climate and Atmospheric Science</i>,
-                        <strong>2</strong>,
+                        <i>npj Climate and Atmospheric Science</i>,
+                        <strong>2</strong>(1),
                         39.
                         doi:<a class="text-link" href="https://doi.org/10.1038/s41612-019-0096-2" rel="noopener noreferrer" target="_blank"> 10.1038/s41612-019-0096-2 </a>
                 </div>
-                <div class="achievement-reference">Takane, Y. , Y. Kikegawa, M. Hara, and C. S. B. Grimmond (2019). Urban warming and future air-conditioning use in an Asian megacity: Importance of positive feedback. <em>NPJ Climate and Atmospheric Science</em>, 2 , 39. <a href="https://doi.org/10.1038/s41612-019-0096-2" rel="noopener noreferrer" target="_blank">https://doi.org/10.1038/s41612-019-0096-2</a>.</div>
+                <div class="achievement-reference">Takane, Y., Y. Kikegawa, M. Hara, and C. S. B. Grimmond (2019). Urban warming and future air-conditioning use in an Asian megacity: Importance of positive feedback. <em>npj Climate and Atmospheric Science</em>, 2(1), 39. <a href="https://doi.org/10.1038/s41612-019-0096-2" rel="noopener noreferrer" target="_blank">https://doi.org/10.1038/s41612-019-0096-2</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2017-foehnlike-wind-with-a-traditional-foehn-effec-28"
-                data-meta="Journal of Applied Meteorology and Climatology, 56, 2067–2079"
+                data-meta="Journal of Applied Meteorology and Climatology, 56(7), 2067–2079"
                 data-role="First author"
                 data-summary=""
                 data-themes="Extreme heat &amp; local winds"
@@ -2107,11 +2104,11 @@ SOFTWARE.
                         2017:
                         Foehnlike wind with a traditional foehn effect plus dry-diabatic heating from the ground surface contributing to high temperatures at the end of a leeward area.
                         <i>Journal of Applied Meteorology and Climatology</i>,
-                        <strong>56</strong>,
+                        <strong>56</strong>(7),
                         2067–2079.
                         doi:<a class="text-link" href="https://doi.org/10.1175/JAMC-D-16-0257.1" rel="noopener noreferrer" target="_blank"> 10.1175/JAMC-D-16-0257.1 </a>
                 </div>
-                <div class="achievement-reference">Takane, Y. , H. Kondo, H. Kusaka, J. Katagi, O. Nagafuchi, K. Nakazawa, N. Kaneyasu, and Y. Miyakami (2017). Foehnlike wind with a traditional foehn effect plus dry-diabatic heating from the ground surface contributing to high temperatures at the end of a leeward area. <em>Journal of Applied Meteorology and Climatology</em>, 56 , 2067–2079. <a href="https://doi.org/10.1175/JAMC-D-16-0257.1" rel="noopener noreferrer" target="_blank">https://doi.org/10.1175/JAMC-D-16-0257.1</a>.</div>
+                <div class="achievement-reference">Takane, Y., H. Kondo, H. Kusaka, J. Katagi, O. Nagafuchi, K. Nakazawa, N. Kaneyasu, and Y. Miyakami (2017). Foehnlike wind with a traditional foehn effect plus dry-diabatic heating from the ground surface contributing to high temperatures at the end of a leeward area. <em>Journal of Applied Meteorology and Climatology</em>, 56(7), 2067–2079. <a href="https://doi.org/10.1175/JAMC-D-16-0257.1" rel="noopener noreferrer" target="_blank">https://doi.org/10.1175/JAMC-D-16-0257.1</a>.</div>
               </article>
               <article
                 class="achievement-source"
@@ -2135,12 +2132,12 @@ SOFTWARE.
                         1035–1052.
                         doi:<a class="text-link" href="https://doi.org/10.1002/joc.5056" rel="noopener noreferrer" target="_blank"> 10.1002/joc.5056 </a>
                 </div>
-                <div class="achievement-reference">Takane, Y. , Y. Kikegawa, M. Hara, T. Ihara, Y. Ohashi, S. A. Adachi, H. Kondo, K. Yamaguchi, and N. Kaneyasu (2017). A climatological validation of urban air temperature and electricity demand simulated by a regional climate model coupled with an urban canopy model and a building energy model in an Asian mega city. <em>International Journal of Climatology</em>, 37 (Suppl. 1), 1035–1052. <a href="https://doi.org/10.1002/joc.5056" rel="noopener noreferrer" target="_blank">https://doi.org/10.1002/joc.5056</a>.</div>
+                <div class="achievement-reference">Takane, Y., Y. Kikegawa, M. Hara, T. Ihara, Y. Ohashi, S. A. Adachi, H. Kondo, K. Yamaguchi, and N. Kaneyasu (2017). A climatological validation of urban air temperature and electricity demand simulated by a regional climate model coupled with an urban canopy model and a building energy model in an Asian mega city. <em>International Journal of Climatology</em>, 37 (Suppl. 1), 1035–1052. <a href="https://doi.org/10.1002/joc.5056" rel="noopener noreferrer" target="_blank">https://doi.org/10.1002/joc.5056</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2017-factors-causing-climatologically-high-tempera-30"
-                data-meta="International Journal of Climatology, 37, 1456–1473"
+                data-meta="International Journal of Climatology, 37(3), 1456–1473"
                 data-role="First author"
                 data-summary=""
                 data-themes="Other"
@@ -2155,16 +2152,16 @@ SOFTWARE.
                         2017:
                         Factors causing climatologically high temperatures in a hottest city in Japan: a multi-scale analysis of Tajimi.
                         <i>International Journal of Climatology</i>,
-                        <strong>37</strong>,
+                        <strong>37</strong>(3),
                         1456–1473.
                         doi:<a class="text-link" href="https://doi.org/10.1002/joc.4790" rel="noopener noreferrer" target="_blank"> 10.1002/joc.4790 </a>
                 </div>
-                <div class="achievement-reference">Takane, Y. , H. Kusaka, H. Kondo, M. Okada, M. Takaki, S. Abe, S. Tanaka, K. Miyamoto, Y. Fuji, and T. Nagai (2017). Factors causing climatologically high temperatures in a hottest city in Japan: a multi-scale analysis of Tajimi. <em>International Journal of Climatology</em>, 37 , 1456–1473. <a href="https://doi.org/10.1002/joc.4790" rel="noopener noreferrer" target="_blank">https://doi.org/10.1002/joc.4790</a>.</div>
+                <div class="achievement-reference">Takane, Y., H. Kusaka, H. Kondo, M. Okada, M. Takaki, S. Abe, S. Tanaka, K. Miyamoto, Y. Fuji, and T. Nagai (2017). Factors causing climatologically high temperatures in a hottest city in Japan: a multi-scale analysis of Tajimi. <em>International Journal of Climatology</em>, 37(3), 1456–1473. <a href="https://doi.org/10.1002/joc.4790" rel="noopener noreferrer" target="_blank">https://doi.org/10.1002/joc.4790</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2015-investigation-of-a-recent-extreme-high-temper-31"
-                data-meta="Quarterly Journal of the Royal Meteorological Society, 141, 1857–1869"
+                data-meta="Quarterly Journal of the Royal Meteorological Society, 141(690), 1857–1869"
                 data-role="First author"
                 data-summary=""
                 data-themes="Extreme heat &amp; local winds"
@@ -2179,20 +2176,20 @@ SOFTWARE.
                         2015:
                         Investigation of a recent extreme high-temperature event in the Tokyo metropolitan area using numerical simulations: the potential role of a 'hybrid' foehn wind.
                         <i>Quarterly Journal of the Royal Meteorological Society</i>,
-                        <strong>141</strong>,
+                        <strong>141</strong>(690),
                         1857–1869.
                         doi:<a class="text-link" href="https://doi.org/10.1002/qj.2490" rel="noopener noreferrer" target="_blank"> 10.1002/qj.2490 </a>
                 </div>
-                <div class="achievement-reference">Takane, Y. , H. Kusaka, and H. Kondo (2015). Investigation of a recent extreme high-temperature event in the Tokyo metropolitan area using numerical simulations: the potential role of a 'hybrid' foehn wind. <em>Quarterly Journal of the Royal Meteorological Society</em>, 141 , 1857–1869. <a href="https://doi.org/10.1002/qj.2490" rel="noopener noreferrer" target="_blank">https://doi.org/10.1002/qj.2490</a>.</div>
+                <div class="achievement-reference">Takane, Y., H. Kusaka, and H. Kondo (2015). Investigation of a recent extreme high-temperature event in the Tokyo metropolitan area using numerical simulations: the potential role of a 'hybrid' foehn wind. <em>Quarterly Journal of the Royal Meteorological Society</em>, 141(690), 1857–1869. <a href="https://doi.org/10.1002/qj.2490" rel="noopener noreferrer" target="_blank">https://doi.org/10.1002/qj.2490</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2014-climatological-study-on-mesoscale-extreme-hig-32"
-                data-meta="International Journal of Climatology, 34, 3926–3938"
+                data-meta="International Journal of Climatology, 34(15), 3926–3938"
                 data-role="First author"
                 data-summary=""
                 data-themes="Extreme heat &amp; local winds"
-                data-title="Climatological study on mesoscale extreme high temperature events in inland of the Tokyo metropolitan area, Japan, during the past 22 years"
+                data-title="Climatological study on mesoscale extreme high temperature events in the inland of the Tokyo Metropolitan Area, Japan, during the past 22 years"
                 data-type="paper"
                 data-url="https://doi.org/10.1002/joc.3951"
                 data-year="2014"
@@ -2201,18 +2198,18 @@ SOFTWARE.
                 <div class="achievement-cv">
                   <strong class="self-name">Takane, Y.</strong>, H. Kusaka, and H. Kondo,
                         2014:
-                        Climatological study on mesoscale extreme high temperature events in inland of the Tokyo metropolitan area, Japan, during the past 22 years.
+                        Climatological study on mesoscale extreme high temperature events in the inland of the Tokyo Metropolitan Area, Japan, during the past 22 years.
                         <i>International Journal of Climatology</i>,
-                        <strong>34</strong>,
+                        <strong>34</strong>(15),
                         3926–3938.
                         doi:<a class="text-link" href="https://doi.org/10.1002/joc.3951" rel="noopener noreferrer" target="_blank"> 10.1002/joc.3951 </a>
                 </div>
-                <div class="achievement-reference">Takane, Y. , H. Kusaka, and H. Kondo (2014). Climatological study on mesoscale extreme high temperature events in inland of the Tokyo metropolitan area, Japan, during the past 22 years. <em>International Journal of Climatology</em>, 34 , 3926–3938. <a href="https://doi.org/10.1002/joc.3951" rel="noopener noreferrer" target="_blank">https://doi.org/10.1002/joc.3951</a>.</div>
+                <div class="achievement-reference">Takane, Y., H. Kusaka, and H. Kondo (2014). Climatological study on mesoscale extreme high temperature events in the inland of the Tokyo Metropolitan Area, Japan, during the past 22 years. <em>International Journal of Climatology</em>, 34(15), 3926–3938. <a href="https://doi.org/10.1002/joc.3951" rel="noopener noreferrer" target="_blank">https://doi.org/10.1002/joc.3951</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2014-mechanism-of-precipitation-increase-with-urba-33"
-                data-meta="Journal of Applied Meteorology and Climatology, 53, 824–839"
+                data-meta="Journal of Applied Meteorology and Climatology, 53(4), 824–839"
                 data-role="Co-author"
                 data-summary=""
                 data-themes="Other"
@@ -2227,16 +2224,16 @@ SOFTWARE.
                         2014:
                         Mechanism of precipitation increase with urbanization in Tokyo as revealed by ensemble climate simulations.
                         <i>Journal of Applied Meteorology and Climatology</i>,
-                        <strong>53</strong>,
+                        <strong>53</strong>(4),
                         824–839.
                         doi:<a class="text-link" href="https://doi.org/10.1175/JAMC-D-13-065.1" rel="noopener noreferrer" target="_blank"> 10.1175/JAMC-D-13-065.1 </a>
                 </div>
-                <div class="achievement-reference">Kusaka, H., K. Nawata, A. Suzuki-Parker, Y. Takane , and N. Furuhashi (2014). Mechanism of precipitation increase with urbanization in Tokyo as revealed by ensemble climate simulations. <em>Journal of Applied Meteorology and Climatology</em>, 53 , 824–839. <a href="https://doi.org/10.1175/JAMC-D-13-065.1" rel="noopener noreferrer" target="_blank">https://doi.org/10.1175/JAMC-D-13-065.1</a>.</div>
+                <div class="achievement-reference">Kusaka, H., K. Nawata, A. Suzuki-Parker, Y. Takane, and N. Furuhashi (2014). Mechanism of precipitation increase with urbanization in Tokyo as revealed by ensemble climate simulations. <em>Journal of Applied Meteorology and Climatology</em>, 53(4), 824–839. <a href="https://doi.org/10.1175/JAMC-D-13-065.1" rel="noopener noreferrer" target="_blank">https://doi.org/10.1175/JAMC-D-13-065.1</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2013-effects-of-synoptic-scale-wind-under-the-typi-34"
-                data-meta="Journal of Applied Meteorology and Climatology, 52, 1764–1778"
+                data-meta="Journal of Applied Meteorology and Climatology, 52(8), 1764–1778"
                 data-role="First author"
                 data-summary=""
                 data-themes="Models &amp; open science"
@@ -2251,20 +2248,20 @@ SOFTWARE.
                         2013:
                         Effects of synoptic-scale wind under the typical summer pressure pattern on the mesoscale high-temperature events in the Osaka and Kyoto urban areas by the WRF model.
                         <i>Journal of Applied Meteorology and Climatology</i>,
-                        <strong>52</strong>,
+                        <strong>52</strong>(8),
                         1764–1778.
                         doi:<a class="text-link" href="https://doi.org/10.1175/JAMC-D-12-0116.1" rel="noopener noreferrer" target="_blank"> 10.1175/JAMC-D-12-0116.1 </a>
                 </div>
-                <div class="achievement-reference">Takane, Y. , Y. Ohashi, H. Kusaka, Y. Shigeta, and Y. Kikegawa (2013). Effects of synoptic-scale wind under the typical summer pressure pattern on the mesoscale high-temperature events in the Osaka and Kyoto urban areas by the WRF model. <em>Journal of Applied Meteorology and Climatology</em>, 52 , 1764–1778. <a href="https://doi.org/10.1175/JAMC-D-12-0116.1" rel="noopener noreferrer" target="_blank">https://doi.org/10.1175/JAMC-D-12-0116.1</a>.</div>
+                <div class="achievement-reference">Takane, Y., Y. Ohashi, H. Kusaka, Y. Shigeta, and Y. Kikegawa (2013). Effects of synoptic-scale wind under the typical summer pressure pattern on the mesoscale high-temperature events in the Osaka and Kyoto urban areas by the WRF model. <em>Journal of Applied Meteorology and Climatology</em>, 52(8), 1764–1778. <a href="https://doi.org/10.1175/JAMC-D-12-0116.1" rel="noopener noreferrer" target="_blank">https://doi.org/10.1175/JAMC-D-12-0116.1</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2012-urban-climate-projection-by-the-wrf-model-at-35"
-                data-meta="Journal of the Meteorological Society of Japan, 90B, 47-64"
+                data-meta="Journal of the Meteorological Society of Japan, 90B, 47–63"
                 data-role="Co-author"
                 data-summary=""
                 data-themes="Models &amp; open science"
-                data-title="Urban climate projection by the WRF model at 3-km grid increment: Dynamical downscaling and predicting heat stress in the 2070's August for Tokyo, Osaka, and Nagoya metropolieses"
+                data-title="Urban Climate Projection by the WRF Model at 3-km Horizontal Grid Increment: Dynamical Downscaling and Predicting Heat Stress in the 2070’s August for Tokyo, Osaka, and Nagoya Metropolises"
                 data-type="paper"
                 data-url="https://doi.org/10.2151/jmsj.2012-B04"
                 data-year="2012"
@@ -2273,22 +2270,22 @@ SOFTWARE.
                 <div class="achievement-cv">
                         Kusaka, H., M. Hara, and <strong class="self-name">Y. Takane</strong>,
                         2012:
-                        Urban climate projection by the WRF model at 3-km grid increment: Dynamical downscaling and predicting heat stress in the 2070's August for Tokyo, Osaka, and Nagoya metropolieses.
+                        Urban Climate Projection by the WRF Model at 3-km Horizontal Grid Increment: Dynamical Downscaling and Predicting Heat Stress in the 2070’s August for Tokyo, Osaka, and Nagoya Metropolises.
                         <i>Journal of the Meteorological Society of Japan</i>,
                         <strong>90B</strong>,
-                        47-64.
+                        47–63.
                         doi:<a class="text-link" href="https://doi.org/10.2151/jmsj.2012-B04" rel="noopener noreferrer" target="_blank"> 10.2151/jmsj.2012-B04 </a>
                 </div>
-                <div class="achievement-reference">Kusaka, H., M. Hara, and Y. Takane (2012). Urban climate projection by the WRF model at 3-km grid increment: Dynamical downscaling and predicting heat stress in the 2070's August for Tokyo, Osaka, and Nagoya metropolieses. <em>Journal of the Meteorological Society of Japan</em>, 90B , 47-64. <a href="https://doi.org/10.2151/jmsj.2012-B04" rel="noopener noreferrer" target="_blank">https://doi.org/10.2151/jmsj.2012-B04</a>.</div>
+                <div class="achievement-reference">Kusaka, H., M. Hara, and Y. Takane (2012). Urban Climate Projection by the WRF Model at 3-km Horizontal Grid Increment: Dynamical Downscaling and Predicting Heat Stress in the 2070’s August for Tokyo, Osaka, and Nagoya Metropolises. <em>Journal of the Meteorological Society of Japan</em>, 90B, 47–63. <a href="https://doi.org/10.2151/jmsj.2012-B04" rel="noopener noreferrer" target="_blank">https://doi.org/10.2151/jmsj.2012-B04</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2011-formation-mechanisms-of-the-extreme-high-surf-36"
-                data-meta="Journal of Applied Meteorology and Climatology, 50, 1827-1841"
+                data-meta="Journal of Applied Meteorology and Climatology, 50(9), 1827–1841"
                 data-role="First author"
                 data-summary=""
                 data-themes="Extreme heat &amp; local winds"
-                data-title="Formation mechanisms of the extreme high surface air temperature of 40.9ºC observed in the Tokyo metropolitan area: Considerations of dynamic foehn and foehnlike wind"
+                data-title="Formation mechanisms of the extreme high surface air temperature of 40.9°C observed in the Tokyo metropolitan area: Considerations of dynamic foehn and foehnlike wind"
                 data-type="paper"
                 data-url="https://doi.org/10.1175/JAMC-D-10-05032.1"
                 data-year="2011"
@@ -2297,18 +2294,18 @@ SOFTWARE.
                 <div class="achievement-cv">
                   <strong class="self-name">Takane, Y.</strong>, and H. Kusaka,
                         2011:
-                        Formation mechanisms of the extreme high surface air temperature of 40.9ºC observed in the Tokyo metropolitan area: Considerations of dynamic foehn and foehnlike wind.
+                        Formation mechanisms of the extreme high surface air temperature of 40.9°C observed in the Tokyo metropolitan area: Considerations of dynamic foehn and foehnlike wind.
                         <i>Journal of Applied Meteorology and Climatology</i>,
-                        <strong>50</strong>,
-                        1827-1841.
+                        <strong>50</strong>(9),
+                        1827–1841.
                         doi:<a class="text-link" href="https://doi.org/10.1175/JAMC-D-10-05032.1" rel="noopener noreferrer" target="_blank"> 10.1175/JAMC-D-10-05032.1 </a>
                 </div>
-                <div class="achievement-reference">Takane, Y. , and H. Kusaka (2011). Formation mechanisms of the extreme high surface air temperature of 40.9ºC observed in the Tokyo metropolitan area: Considerations of dynamic foehn and foehnlike wind. <em>Journal of Applied Meteorology and Climatology</em>, 50 , 1827-1841. <a href="https://doi.org/10.1175/JAMC-D-10-05032.1" rel="noopener noreferrer" target="_blank">https://doi.org/10.1175/JAMC-D-10-05032.1</a>.</div>
+                <div class="achievement-reference">Takane, Y., and H. Kusaka (2011). Formation mechanisms of the extreme high surface air temperature of 40.9°C observed in the Tokyo metropolitan area: Considerations of dynamic foehn and foehnlike wind. <em>Journal of Applied Meteorology and Climatology</em>, 50(9), 1827–1841. <a href="https://doi.org/10.1175/JAMC-D-10-05032.1" rel="noopener noreferrer" target="_blank">https://doi.org/10.1175/JAMC-D-10-05032.1</a>.</div>
               </article>
               <article
                 class="achievement-source"
                 data-id="paper-2010-reproducibility-of-regional-climate-in-centra-37"
-                data-meta="SOLA, 6, 113-116"
+                data-meta="SOLA, 6, 113–116"
                 data-role="Co-author"
                 data-summary=""
                 data-themes="Models &amp; open science"
@@ -2324,9 +2321,9 @@ SOFTWARE.
                         Reproducibility of regional climate in central Japan using the 4-km resolution WRF model.
                         <i>SOLA</i>,
                         <strong>6</strong>,
-                        113-116. doi:<a class="text-link" href="https://doi.org/10.2151/sola.2010-029" rel="noopener noreferrer" target="_blank"> 10.2151/sola.2010-029 </a>
+                        113–116. doi:<a class="text-link" href="https://doi.org/10.2151/sola.2010-029" rel="noopener noreferrer" target="_blank"> 10.2151/sola.2010-029 </a>
                 </div>
-                <div class="achievement-reference">Kusaka, H., T. Takata, and Y. Takane (2010). Reproducibility of regional climate in central Japan using the 4-km resolution WRF model. <em>SOLA</em>, 6 , 113-116. <a href="https://doi.org/10.2151/sola.2010-029" rel="noopener noreferrer" target="_blank">https://doi.org/10.2151/sola.2010-029</a>.</div>
+                <div class="achievement-reference">Kusaka, H., T. Takata, and Y. Takane (2010). Reproducibility of regional climate in central Japan using the 4-km resolution WRF model. <em>SOLA</em>, 6, 113–116. <a href="https://doi.org/10.2151/sola.2010-029" rel="noopener noreferrer" target="_blank">https://doi.org/10.2151/sola.2010-029</a>.</div>
               </article>
               <!--CATEGORY: GRANTS & PROJECTS / 競争的資金-->
               <!-- LOTUS type, period and funding ceiling follow the 2026-09-01 selection notice. -->
@@ -4061,7 +4058,7 @@ SOFTWARE.
                 <div class="section-kicker">RESEARCH STORIES</div>
                 <h2>Research stories</h2>
               </div>
-              <p>Open a card to read the full article on this page. The full articles are currently available in Japanese.</p>
+              <p>Select a topic to read more. Articles in Japanese are marked below.</p>
             </div>
             <div class="story-grid story-accordion">
               <details class="story story-detail primary" id="topic-02-使用しやすいシンプルな都市キャノピー・建物エネルギーモデルを開発・公開しました">
@@ -4081,15 +4078,18 @@ SOFTWARE.
                   </span>
                   <span class="story-date">Model &amp; open science</span>
                   <span class="story-title">Urban climate, buildings and energy in one model</span>
-                  <span class="story-excerpt">An introduction to SLUCM+BEM, its applications, open code and future development.</span>
+                  <span class="story-excerpt">How SLUCM+BEM simulates indoor temperatures and electricity use, with results from London and Tokyo.</span>
                   <span class="story-toggle">
-                    <span class="when-closed">Read Japanese article ↓</span>
+                    <span class="when-closed">Read article ↓</span>
                     <span class="when-open">Close ↑</span>
                   </span>
                 </summary>
                 <div class="story-body topic-body">
-                  <p class="source-note">The full article below is in Japanese.</p>
-                  <p>（執筆中...φ(・ω・ )）</p>
+                  <p>How quickly does a room warm up after the air conditioner is switched off? The answer depends on the outdoor temperature, the heat stored in the building and the rate at which air moves between indoors and outdoors.</p>
+                  <p>In 2024, we coupled a single-layer urban canopy model (SLUCM) with a building energy model (BEM). Version 1.0 calculates how weather and human activity affect electricity use in buildings and the heat they release into the city.</p>
+                  <p>Version 2.0 calculates indoor temperature from the indoor heat balance. In London homes without active heating or cooling, the model captured changes over several days to a week. The ensemble mean still showed larger day–night swings than the average observed across the homes. In Tokyo’s office districts, the new version substantially reduced the overestimation of electricity use.</p>
+                  <p>This lets us examine the cooling people experience indoors and the heat released outdoors by air conditioning in the same simulation.</p>
+                  <p><a class="text-link" href="https://doi.org/10.5194/gmd-17-8639-2024" rel="noopener noreferrer" target="_blank">Version 1.0 paper (2024)</a> · <a class="text-link" href="https://doi.org/10.5194/gmd-19-12061-2026" rel="noopener noreferrer" target="_blank">Version 2.0 paper (2026)</a> · <a class="text-link" href="https://doi.org/10.5281/zenodo.18918749" rel="noopener noreferrer" target="_blank">WRF-coupled v2.0 source code on Zenodo</a></p>
                   <button class="story-close" type="button">Close article ↑</button>
                 </div>
               </details>
